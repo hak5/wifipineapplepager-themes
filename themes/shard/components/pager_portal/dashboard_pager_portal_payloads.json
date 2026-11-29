@@ -1,0 +1,115 @@
+{
+  "screen_name": "pager_portal_payloads_dashboard",
+  "status_bar": "default",
+  "windowed_canvas": false,
+  "cache_canvases": false,
+  "background": {
+    "layers": [
+      {
+        "image_path": "assets/pager_portal/pager_portal_dashboard_payloads.png",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "text": "Payload Portal",
+        "text_size": "large",
+        "text_color_palette": "magenta",
+        "x": 5
+      }
+    ],
+    "background_color": {
+      "r": 12,
+      "g": 10,
+      "b": 31
+    }
+  },
+  "pages": [
+    {
+      "page_index": 0,
+      "menu_items": [
+        {
+          "id": "Get Payloads",
+          "layers": [
+            {
+              "text": "Get Payloads",
+              "x": -11,
+              "y": 60,
+              "text_color_palette": "blue"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_magenta_276x24.png",
+              "x": -25,
+              "y": 54
+            },
+            {
+              "text": "Get Payloads",
+              "x": -11,
+              "y": 60,
+              "text_color_palette": "yellow"
+            }
+          ],
+          "x": 60,
+          "y": 20,
+          "target": "pager_portal_get_payloads_dashboard"
+        },
+        {
+          "id": "Update Payloads",
+          "layers": [
+            {
+              "text": "Update Payloads",
+              "x": -11,
+              "y": 87,
+              "text_color_palette": "blue"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_magenta_276x24.png",
+              "x": -25,
+              "y": 81
+            },
+            {
+              "text": "Update Payloads",
+              "x": -11,
+              "y": 87,
+              "text_color_palette": "yellow"
+            }
+          ],
+          "x": 60,
+          "y": 20,
+          "target": "pager_portal_update_payloads_dashboard"
+        },
+        {
+          "id": "Uninstall Payloads",
+          "layers": [
+            {
+              "text": "Uninstall Payloads",
+              "x": -11,
+              "y": 114,
+              "text_color_palette": "blue"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_magenta_276x24.png",
+              "x": -25,
+              "y": 108
+            },
+            {
+              "text": "Uninstall Payloads",
+              "x": -11,
+              "y": 114,
+              "text_color_palette": "yellow"
+            }
+          ],
+          "x": 60,
+          "y": 20,
+          "target": "pager_portal_installed_payloads_list",
+          "variable": "$_INSTALLED_PAYLOADS_LIST"
+        }
+      ]
+    }
+  ]
+}

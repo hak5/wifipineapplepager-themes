@@ -1,0 +1,666 @@
+{
+  "screen_name": "pineap_filters_submenu",
+  "status_bar": "default",
+  "windowed_canvas": false,
+  "cache_canvases": false,
+  "button_map": {
+    "a": "select",
+    "b": "back",
+    "up": "previous",
+    "down": "next",
+    "left": "noop",
+    "right": "back"
+  },
+  "background": {
+    "layers": [
+      {
+        "image_path": "assets/pineap_bg.png",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "text": "PineAP",
+        "x": 340,
+        "y": 50,
+        "text_color_palette": "gray"
+      },
+      {
+        "text": "Open AP",
+        "x": 340,
+        "y": 85,
+        "text_color_palette": "gray"
+      },
+      {
+        "text": "Evil WPA",
+        "x": 340,
+        "y": 120,
+        "text_color_palette": "gray"
+      },
+      {
+        "text": "SSID Pool",
+        "x": 340,
+        "y": 155,
+        "text_color_palette": "gray"
+      },
+      {
+        "image_path": "assets/shard/rail_tab_4.png",
+        "x": 326,
+        "y": 183
+      },
+      {
+        "text": "Filters",
+        "x": 340,
+        "y": 190,
+        "text_color_palette": "black"
+      },
+      {
+        "image_path": "assets/help.png",
+        "x": 172,
+        "y": 11,
+        "recolor_palette": "gray"
+      },
+      {
+        "text": ">",
+        "x": 186,
+        "y": 9,
+        "text_size": "small",
+        "text_color_palette": "gray"
+      }
+    ],
+    "background_color": {
+      "r": 12,
+      "g": 10,
+      "b": 31
+    }
+  },
+  "pages": [
+    {
+      "page_index": 0,
+      "menu_items": [
+        {
+          "id": "Client Filter",
+          "x": 170,
+          "y": 50,
+          "layers": [
+            {
+              "text": "Client Filter:",
+              "text_color_palette": "blue",
+              "x": -150
+            },
+            {
+              "variable_name": "$_FILTER_CLIENT_MODE",
+              "x": 50,
+              "toggle_template": {
+                "enabled": [
+                  {
+                    "image_path": "assets/swap.png",
+                    "x": 76,
+                    "y": 4,
+                    "recolor_palette": "gray"
+                  },
+                  {
+                    "text": "Allow",
+                    "text_size": "medium",
+                    "text_color_palette": "green",
+                    "center_text_within": {
+                      "draw_bounds": false,
+                      "start_x": 360,
+                      "end_x": 440,
+                      "start_y": 45,
+                      "end_y": 71
+                    }
+                  }
+                ],
+                "disabled": [
+                  {
+                    "image_path": "assets/swap.png",
+                    "x": 76,
+                    "y": 4,
+                    "recolor_palette": "gray"
+                  },
+                  {
+                    "text": "Deny",
+                    "text_size": "medium",
+                    "text_color_palette": "red",
+                    "center_text_within": {
+                      "draw_bounds": false,
+                      "start_x": 360,
+                      "end_x": 440,
+                      "start_y": 45,
+                      "end_y": 71
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_green_312x29.png",
+              "x": -164,
+              "y": -6
+            },
+            {
+              "text": "Client Filter:",
+              "text_color_palette": "yellow",
+              "x": -150
+            },
+            {
+              "variable_name": "$_FILTER_CLIENT_MODE",
+              "x": 50,
+              "toggle_template": {
+                "enabled": [
+                  {
+                    "image_path": "assets/swap.png",
+                    "x": 76,
+                    "y": 4,
+                    "recolor_palette": "gray"
+                  },
+                  {
+                    "text": "Allow",
+                    "text_size": "medium",
+                    "text_color_palette": "green",
+                    "center_text_within": {
+                      "draw_bounds": false,
+                      "start_x": 360,
+                      "end_x": 440,
+                      "start_y": 45,
+                      "end_y": 71
+                    }
+                  }
+                ],
+                "disabled": [
+                  {
+                    "image_path": "assets/swap.png",
+                    "x": 76,
+                    "y": 4,
+                    "recolor_palette": "gray"
+                  },
+                  {
+                    "text": "Deny",
+                    "text_size": "medium",
+                    "text_color_palette": "red",
+                    "center_text_within": {
+                      "draw_bounds": false,
+                      "start_x": 360,
+                      "end_x": 440,
+                      "start_y": 45,
+                      "end_y": 71
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "target": "inline_toggle",
+          "variable": "$_FILTER_CLIENT_MODE",
+          "button_map": {
+            "left": "target pineap_filters_submenu_explained Client Filter"
+          }
+        },
+        {
+          "id": "Allowed Client List",
+          "x": 170,
+          "y": 85,
+          "layers": [
+            {
+              "image_path": "assets/menu.png",
+              "x": -146,
+              "y": 5
+            },
+            {
+              "text": "Allowed Client List",
+              "x": -110,
+              "text_color_palette": "blue"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_green_312x29.png",
+              "x": -160,
+              "y": -6
+            },
+            {
+              "image_path": "assets/menu.png",
+              "x": -146,
+              "y": 5
+            },
+            {
+              "text": "Allowed Client List",
+              "x": -110,
+              "text_color_palette": "yellow"
+            }
+          ],
+          "target": "filter_list",
+          "variable": "$_FILTER_CLIENT_ALLOW_LIST",
+          "button_map": {
+            "left": "target pineap_filters_submenu_explained Allowed Client List"
+          }
+        },
+        {
+          "id": "Denied Client List",
+          "x": 170,
+          "y": 120,
+          "layers": [
+            {
+              "image_path": "assets/menu.png",
+              "x": -146,
+              "y": 5
+            },
+            {
+              "text": "Denied Client List",
+              "x": -110,
+              "text_color_palette": "blue"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_green_312x29.png",
+              "x": -160,
+              "y": -6
+            },
+            {
+              "image_path": "assets/menu.png",
+              "x": -146,
+              "y": 5
+            },
+            {
+              "text": "Denied Client List",
+              "x": -110,
+              "text_color_palette": "yellow"
+            }
+          ],
+          "target": "filter_list",
+          "variable": "$_FILTER_CLIENT_DENY_LIST",
+          "button_map": {
+            "left": "target pineap_filters_submenu_explained Denied Client List"
+          }
+        },
+        {
+          "id": "Add Allowed Client",
+          "x": 170,
+          "y": 155,
+          "layers": [
+            {
+              "image_path": "assets/keyboard.png",
+              "x": -147,
+              "y": 4
+            },
+            {
+              "text": "Add Allowed Client",
+              "x": -110,
+              "text_color_palette": "blue"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_green_312x29.png",
+              "x": -161,
+              "y": -6
+            },
+            {
+              "image_path": "assets/keyboard.png",
+              "x": -147,
+              "y": 4
+            },
+            {
+              "text": "Add Allowed Client",
+              "x": -110,
+              "text_color_palette": "yellow"
+            }
+          ],
+          "target": "edit_mac_dialog",
+          "variable": "$_FILTER_CLIENT_ALLOW_ADD",
+          "button_map": {
+            "left": "target pineap_filters_submenu_explained Add Allowed Client"
+          }
+        },
+        {
+          "id": "Add Denied Client",
+          "x": 170,
+          "y": 190,
+          "layers": [
+            {
+              "image_path": "assets/keyboard.png",
+              "x": -147,
+              "y": 4
+            },
+            {
+              "text": "Add Denied Client",
+              "x": -110,
+              "text_color_palette": "blue"
+            },
+            {
+              "image_path": "assets/down.png",
+              "x": -166,
+              "y": 16,
+              "recolor_palette": "gray"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_green_312x29.png",
+              "x": -161,
+              "y": -6
+            },
+            {
+              "image_path": "assets/keyboard.png",
+              "x": -147,
+              "y": 4
+            },
+            {
+              "text": "Add Denied Client",
+              "x": -110,
+              "text_color_palette": "yellow"
+            },
+            {
+              "image_path": "assets/down.png",
+              "x": -166,
+              "y": 16,
+              "recolor_palette": "gray"
+            }
+          ],
+          "target": "edit_mac_dialog",
+          "variable": "$_FILTER_CLIENT_DENY_ADD",
+          "button_map": {
+            "left": "target pineap_filters_submenu_explained Add Denied Client"
+          }
+        }
+      ]
+    },
+    {
+      "page_index": 1,
+      "menu_items": [
+        {
+          "id": "Network Filter",
+          "x": 170,
+          "y": 50,
+          "layers": [
+            {
+              "text": "Network Filter:",
+              "text_color_palette": "blue",
+              "x": -150
+            },
+            {
+              "variable_name": "$_FILTER_NETWORK_MODE",
+              "x": 50,
+              "toggle_template": {
+                "enabled": [
+                  {
+                    "image_path": "assets/swap.png",
+                    "x": 76,
+                    "y": 4,
+                    "recolor_palette": "gray"
+                  },
+                  {
+                    "text": "Allow",
+                    "text_size": "medium",
+                    "text_color_palette": "green",
+                    "center_text_within": {
+                      "draw_bounds": false,
+                      "start_x": 370,
+                      "end_x": 440,
+                      "start_y": 45,
+                      "end_y": 71
+                    }
+                  }
+                ],
+                "disabled": [
+                  {
+                    "image_path": "assets/swap.png",
+                    "x": 76,
+                    "y": 4,
+                    "recolor_palette": "gray"
+                  },
+                  {
+                    "text": "Deny",
+                    "text_size": "medium",
+                    "text_color_palette": "red",
+                    "center_text_within": {
+                      "draw_bounds": false,
+                      "start_x": 370,
+                      "end_x": 440,
+                      "start_y": 45,
+                      "end_y": 71
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "image_path": "assets/up.png",
+              "x": -166,
+              "y": 2,
+              "recolor_palette": "gray"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_green_320x29.png",
+              "x": -170,
+              "y": -6
+            },
+            {
+              "text": "Network Filter:",
+              "text_color_palette": "yellow",
+              "x": -150
+            },
+            {
+              "variable_name": "$_FILTER_NETWORK_MODE",
+              "x": 50,
+              "toggle_template": {
+                "enabled": [
+                  {
+                    "image_path": "assets/swap.png",
+                    "x": 76,
+                    "y": 4,
+                    "recolor_palette": "gray"
+                  },
+                  {
+                    "text": "Allow",
+                    "text_size": "medium",
+                    "text_color_palette": "green",
+                    "center_text_within": {
+                      "draw_bounds": false,
+                      "start_x": 370,
+                      "end_x": 440,
+                      "start_y": 45,
+                      "end_y": 71
+                    }
+                  }
+                ],
+                "disabled": [
+                  {
+                    "image_path": "assets/swap.png",
+                    "x": 76,
+                    "y": 4,
+                    "recolor_palette": "gray"
+                  },
+                  {
+                    "text": "Deny",
+                    "text_size": "medium",
+                    "text_color_palette": "red",
+                    "center_text_within": {
+                      "draw_bounds": false,
+                      "start_x": 370,
+                      "end_x": 440,
+                      "start_y": 45,
+                      "end_y": 71
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "image_path": "assets/up.png",
+              "x": -166,
+              "y": 2,
+              "recolor_palette": "gray"
+            }
+          ],
+          "target": "inline_toggle",
+          "variable": "$_FILTER_NETWORK_MODE",
+          "button_map": {
+            "left": "target pineap_filters_submenu_explained Network Filter"
+          }
+        },
+        {
+          "id": "Allowed Network List",
+          "x": 170,
+          "y": 85,
+          "layers": [
+            {
+              "image_path": "assets/menu.png",
+              "x": -146,
+              "y": 5
+            },
+            {
+              "text": "Allowed Network List",
+              "x": -110,
+              "text_color_palette": "blue"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_green_312x29.png",
+              "x": -160,
+              "y": -6
+            },
+            {
+              "image_path": "assets/menu.png",
+              "x": -146,
+              "y": 5
+            },
+            {
+              "text": "Allowed Network List",
+              "x": -110,
+              "text_color_palette": "yellow"
+            }
+          ],
+          "target": "filter_list",
+          "variable": "$_FILTER_NETWORK_ALLOW_LIST",
+          "button_map": {
+            "left": "target pineap_filters_submenu_explained Allowed Network List"
+          }
+        },
+        {
+          "id": "Denied Network List",
+          "x": 170,
+          "y": 120,
+          "layers": [
+            {
+              "image_path": "assets/menu.png",
+              "x": -146,
+              "y": 5
+            },
+            {
+              "text": "Denied Network List",
+              "x": -110,
+              "text_color_palette": "blue"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_green_312x29.png",
+              "x": -160,
+              "y": -6
+            },
+            {
+              "image_path": "assets/menu.png",
+              "x": -146,
+              "y": 5
+            },
+            {
+              "text": "Denied Network List",
+              "x": -110,
+              "text_color_palette": "yellow"
+            }
+          ],
+          "target": "filter_list",
+          "variable": "$_FILTER_NETWORK_DENY_LIST",
+          "button_map": {
+            "left": "target pineap_filters_submenu_explained Denied Network List"
+          }
+        },
+        {
+          "id": "Add Allowed Network",
+          "x": 170,
+          "y": 155,
+          "layers": [
+            {
+              "image_path": "assets/keyboard.png",
+              "x": -147,
+              "y": 4
+            },
+            {
+              "text": "Add Allowed Network",
+              "x": -110,
+              "text_color_palette": "blue"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_green_312x29.png",
+              "x": -161,
+              "y": -6
+            },
+            {
+              "image_path": "assets/keyboard.png",
+              "x": -147,
+              "y": 4
+            },
+            {
+              "text": "Add Allowed Network",
+              "x": -110,
+              "text_color_palette": "yellow"
+            }
+          ],
+          "target": "edit_string_dialog",
+          "variable": "$_FILTER_NETWORK_ALLOW_ADD",
+          "button_map": {
+            "left": "target pineap_filters_submenu_explained Add Allowed Network"
+          }
+        },
+        {
+          "id": "Add Denied Network",
+          "x": 170,
+          "y": 190,
+          "layers": [
+            {
+              "image_path": "assets/keyboard.png",
+              "x": -147,
+              "y": 4
+            },
+            {
+              "text": "Add Denied Network",
+              "x": -110,
+              "text_color_palette": "blue"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_green_312x29.png",
+              "x": -161,
+              "y": -6
+            },
+            {
+              "image_path": "assets/keyboard.png",
+              "x": -147,
+              "y": 4
+            },
+            {
+              "text": "Add Denied Network",
+              "x": -110,
+              "text_color_palette": "yellow"
+            }
+          ],
+          "target": "edit_string_dialog",
+          "variable": "$_FILTER_NETWORK_DENY_ADD",
+          "button_map": {
+            "left": "target pineap_filters_submenu_explained Add Denied Network"
+          }
+        }
+      ]
+    }
+  ]
+}

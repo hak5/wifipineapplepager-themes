@@ -1,0 +1,335 @@
+{
+  "screen_name": "settings_gps_advanced",
+  "status_bar": "gps",
+  "windowed_canvas": false,
+  "cache_canvases": false,
+  "button_map": {
+    "a": "select",
+    "b": "back",
+    "up": "previous",
+    "down": "next",
+    "left": "noop",
+    "right": "back"
+  },
+  "background": {
+    "layers": [
+      {
+        "image_path": "assets/settings_bg.png",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "text": "Clock",
+        "x": 340,
+        "y": 50,
+        "text_color_palette": "gray"
+      },
+      {
+        "image_path": "assets/shard/rail_tab_1.png",
+        "x": 326,
+        "y": 78
+      },
+      {
+        "text": "GPS",
+        "x": 340,
+        "y": 85,
+        "text_color_palette": "black"
+      },
+      {
+        "text": "Updates",
+        "x": 340,
+        "y": 120,
+        "text_color_palette": "gray"
+      },
+      {
+        "text": "Help",
+        "x": 340,
+        "y": 155,
+        "text_color_palette": "gray"
+      },
+      {
+        "text": "About",
+        "x": 340,
+        "y": 190,
+        "text_color_palette": "gray"
+      },
+      {
+        "text": "GPSd Compatability Mode Only:",
+        "text_color_palette": "gray",
+        "x": 20,
+        "y": 124,
+        "text_size": "small"
+      },
+      {
+        "image_path": "assets/help.png",
+        "x": 172,
+        "y": 11,
+        "recolor_palette": "gray"
+      },
+      {
+        "text": ">",
+        "x": 186,
+        "y": 9,
+        "text_size": "small",
+        "text_color_palette": "gray"
+      }
+    ],
+    "background_color": {
+      "r": 12,
+      "g": 10,
+      "b": 31
+    }
+  },
+  "pages": [
+    {
+      "page_index": 0,
+      "menu_items": [
+        {
+          "id": "Service",
+          "x": 170,
+          "y": 50,
+          "layers": [
+            {
+              "text": "GPS Service:",
+              "text_color_palette": "blue",
+              "x": -150
+            },
+            {
+              "variable_name": "$_GPS_NATIVE",
+              "x": 50,
+              "toggle_template": {
+                "enabled": [
+                  {
+                    "image_path": "assets/swap.png",
+                    "x": 76,
+                    "y": 4,
+                    "recolor_palette": "gray"
+                  },
+                  {
+                    "text": "native",
+                    "text_size": "medium",
+                    "text_color_palette": "green",
+                    "center_text_within": {
+                      "draw_bounds": false,
+                      "start_x": 360,
+                      "end_x": 440,
+                      "start_y": 45,
+                      "end_y": 71
+                    }
+                  }
+                ],
+                "disabled": [
+                  {
+                    "image_path": "assets/swap.png",
+                    "x": 76,
+                    "y": 4,
+                    "recolor_palette": "gray"
+                  },
+                  {
+                    "text": "gpsd",
+                    "text_size": "medium",
+                    "text_color_palette": "blue",
+                    "center_text_within": {
+                      "draw_bounds": false,
+                      "start_x": 360,
+                      "end_x": 440,
+                      "start_y": 45,
+                      "end_y": 71
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_yellow_312x29.png",
+              "x": -164,
+              "y": -6
+            },
+            {
+              "text": "GPS Service:",
+              "text_color_palette": "yellow",
+              "x": -150
+            },
+            {
+              "variable_name": "$_GPS_NATIVE",
+              "x": 50,
+              "toggle_template": {
+                "enabled": [
+                  {
+                    "image_path": "assets/swap.png",
+                    "x": 76,
+                    "y": 4,
+                    "recolor_palette": "gray"
+                  },
+                  {
+                    "text": "native",
+                    "text_size": "medium",
+                    "text_color_palette": "green",
+                    "center_text_within": {
+                      "draw_bounds": false,
+                      "start_x": 360,
+                      "end_x": 440,
+                      "start_y": 45,
+                      "end_y": 71
+                    }
+                  }
+                ],
+                "disabled": [
+                  {
+                    "image_path": "assets/swap.png",
+                    "x": 76,
+                    "y": 4,
+                    "recolor_palette": "gray"
+                  },
+                  {
+                    "text": "gpsd",
+                    "text_size": "medium",
+                    "text_color_palette": "blue",
+                    "center_text_within": {
+                      "draw_bounds": false,
+                      "start_x": 360,
+                      "end_x": 440,
+                      "start_y": 45,
+                      "end_y": 71
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "target": "inline_toggle",
+          "variable": "$_GPS_NATIVE",
+          "button_map": {
+            "left": "target settings_gps_advanced_explained Service"
+          }
+        },
+        {
+          "id": "Port",
+          "x": 170,
+          "y": 52,
+          "layers": [
+            {
+              "image_path": "assets/menu.png",
+              "y": 38,
+              "x": -146
+            },
+            {
+              "text": "Serial Device",
+              "x": -110,
+              "text_color_palette": "blue",
+              "y": 33
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_yellow_312x29.png",
+              "x": -160,
+              "y": 27
+            },
+            {
+              "image_path": "assets/menu.png",
+              "y": 38,
+              "x": -146
+            },
+            {
+              "text": "Serial Device",
+              "x": -110,
+              "text_color_palette": "yellow",
+              "y": 33
+            }
+          ],
+          "target": "option_dialog",
+          "variable": "$_GPS_DEVICE",
+          "button_map": {
+            "left": "target settings_gps_advanced_explained Port"
+          }
+        },
+        {
+          "id": "Baud Rate",
+          "x": 170,
+          "y": 120,
+          "layers": [
+            {
+              "image_path": "assets/menu.png",
+              "y": 38,
+              "x": -146
+            },
+            {
+              "text": "GPSd Baud Rate",
+              "x": -110,
+              "text_color_palette": "blue",
+              "y": 33
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_yellow_312x29.png",
+              "x": -160,
+              "y": 27
+            },
+            {
+              "image_path": "assets/menu.png",
+              "y": 38,
+              "x": -146
+            },
+            {
+              "text": "GPSd Baud Rate",
+              "x": -110,
+              "text_color_palette": "yellow",
+              "y": 33
+            }
+          ],
+          "target": "option_dialog",
+          "variable": "$_GPS_BAUD",
+          "button_map": {
+            "left": "target settings_gps_advanced_explained Baud Rate"
+          }
+        },
+        {
+          "id": "restart",
+          "x": 170,
+          "y": 155,
+          "layers": [
+            {
+              "image_path": "assets/start.png",
+              "x": -145,
+              "y": 35,
+              "recolor_palette": "blue"
+            },
+            {
+              "text": "Restart GPSd",
+              "x": -110,
+              "text_color_palette": "blue",
+              "y": 33
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_yellow_308x29.png",
+              "x": -159,
+              "y": 27
+            },
+            {
+              "image_path": "assets/start.png",
+              "x": -145,
+              "y": 35,
+              "recolor_palette": "red"
+            },
+            {
+              "text": "Restart GPSd",
+              "x": -110,
+              "text_color_palette": "yellow",
+              "y": 33
+            }
+          ],
+          "target": "function_restart_gpsd",
+          "button_map": {
+            "left": "target settings_gps_advanced_explained restart"
+          }
+        }
+      ]
+    }
+  ]
+}

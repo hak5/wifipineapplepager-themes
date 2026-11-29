@@ -1,0 +1,319 @@
+{
+  "template": {
+    "screen_name": "pager_portal_get_alert_payloads",
+    "status_bar": "min",
+    "windowed_canvas": false,
+    "cache_canvases": false,
+    "button_map": {
+      "a": "select",
+      "b": "back",
+      "up": "previous",
+      "down": "next",
+      "left": "previous_page",
+      "right": "next_page"
+    },
+    "background": {
+      "layers": [
+        {
+          "image_path": "assets/pager_portal/pager_portal_dashboard_alert_payloads.png",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "text": "Alert Payloads",
+          "text_size": "large",
+          "text_color_palette": "orange",
+          "x": 5
+        },
+        {
+          "variable_name": "$_LIST_SIZE",
+          "x": 215,
+          "y": 206,
+          "string_template": {
+            "text_size": "small",
+            "text_color_palette": "medium_gray",
+            "center_text_within": {
+              "draw_bounds": false,
+              "start_x": 205,
+              "end_x": 225,
+              "start_y": 206,
+              "end_y": 218
+            }
+          }
+        },
+        {
+          "variable_name": "$_LIST_PAGINATOR_LABEL_SHORT",
+          "x": 230,
+          "y": 206,
+          "use_template": "list_pagination_label"
+        }
+      ],
+      "background_color": {
+        "r": 12,
+        "g": 10,
+        "b": 31
+      }
+    },
+    "pages": [
+      {
+        "menu_items": [
+          {
+            "id": "Slot0",
+            "x": 20,
+            "layers": [
+              {
+                "variable_name": "$_LIST_ITEM",
+                "x": 44,
+                "y": 60,
+                "string_template": {
+                  "text_size": "medium",
+                  "text_color_palette": "green",
+                  "max_chars": 20,
+                  "wrap_text": false,
+                  "max_lines": 1
+                }
+              },
+              {
+                "image_path": "assets/folder.png",
+                "x": 19,
+                "y": 62,
+                "recolor_palette": "yellow"
+              }
+            ],
+            "selected_layers": [
+              {
+                "image_path": "assets/shard/bar_orange_288x26.png",
+                "x": 5,
+                "y": 54
+              },
+              {
+                "variable_name": "$_LIST_ITEM",
+                "x": 44,
+                "y": 60,
+                "string_template": {
+                  "text_size": "medium",
+                  "text_color_palette": "yellow",
+                  "max_chars": 20,
+                  "wrap_text": false,
+                  "max_lines": 1
+                }
+              },
+              {
+                "image_path": "assets/folder.png",
+                "x": 19,
+                "y": 62,
+                "recolor_palette": "green"
+              }
+            ],
+            "target": "pager_portal_get_payloads_for_category_list",
+            "variable": "$_LIST_ITEM"
+          },
+          {
+            "id": "Slot1",
+            "x": 20,
+            "layers": [
+              {
+                "variable_name": "$_LIST_ITEM",
+                "x": 46,
+                "y": 89,
+                "string_template": {
+                  "text_size": "medium",
+                  "text_color_palette": "green",
+                  "max_chars": 20,
+                  "wrap_text": false,
+                  "max_lines": 1
+                }
+              },
+              {
+                "image_path": "assets/folder.png",
+                "x": 19,
+                "y": 91,
+                "recolor_palette": "yellow"
+              }
+            ],
+            "selected_layers": [
+              {
+                "image_path": "assets/shard/bar_orange_288x26.png",
+                "x": 5,
+                "y": 83
+              },
+              {
+                "variable_name": "$_LIST_ITEM",
+                "x": 46,
+                "y": 89,
+                "string_template": {
+                  "text_size": "medium",
+                  "text_color_palette": "yellow",
+                  "max_chars": 20,
+                  "wrap_text": false,
+                  "max_lines": 1
+                }
+              },
+              {
+                "image_path": "assets/folder.png",
+                "x": 19,
+                "y": 91,
+                "recolor_palette": "green"
+              }
+            ],
+            "target": "pager_portal_get_payloads_for_category_list",
+            "variable": "$_LIST_ITEM"
+          },
+          {
+            "id": "Slot2",
+            "x": 20,
+            "layers": [
+              {
+                "variable_name": "$_LIST_ITEM",
+                "x": 46,
+                "y": 118,
+                "string_template": {
+                  "text_size": "medium",
+                  "text_color_palette": "green",
+                  "max_chars": 20,
+                  "wrap_text": false,
+                  "max_lines": 1
+                }
+              },
+              {
+                "image_path": "assets/folder.png",
+                "x": 19,
+                "y": 120,
+                "recolor_palette": "yellow"
+              }
+            ],
+            "selected_layers": [
+              {
+                "image_path": "assets/shard/bar_orange_288x26.png",
+                "x": 5,
+                "y": 112
+              },
+              {
+                "variable_name": "$_LIST_ITEM",
+                "x": 46,
+                "y": 118,
+                "string_template": {
+                  "text_size": "medium",
+                  "text_color_palette": "yellow",
+                  "max_chars": 20,
+                  "wrap_text": false,
+                  "max_lines": 1
+                }
+              },
+              {
+                "image_path": "assets/folder.png",
+                "x": 19,
+                "y": 120,
+                "recolor_palette": "green"
+              }
+            ],
+            "target": "pager_portal_get_payloads_for_category_list",
+            "variable": "$_LIST_ITEM"
+          },
+          {
+            "id": "Slot3",
+            "x": 20,
+            "layers": [
+              {
+                "variable_name": "$_LIST_ITEM",
+                "x": 46,
+                "y": 147,
+                "string_template": {
+                  "text_size": "medium",
+                  "text_color_palette": "green",
+                  "max_chars": 20,
+                  "wrap_text": false,
+                  "max_lines": 1
+                }
+              },
+              {
+                "image_path": "assets/folder.png",
+                "x": 19,
+                "y": 150,
+                "recolor_palette": "yellow"
+              }
+            ],
+            "selected_layers": [
+              {
+                "image_path": "assets/shard/bar_orange_288x26.png",
+                "x": 5,
+                "y": 141
+              },
+              {
+                "variable_name": "$_LIST_ITEM",
+                "x": 46,
+                "y": 147,
+                "string_template": {
+                  "text_size": "medium",
+                  "text_color_palette": "yellow",
+                  "max_chars": 20,
+                  "wrap_text": false,
+                  "max_lines": 1
+                }
+              },
+              {
+                "image_path": "assets/folder.png",
+                "x": 19,
+                "y": 150,
+                "recolor_palette": "green"
+              }
+            ],
+            "target": "pager_portal_get_payloads_for_category_list",
+            "variable": "$_LIST_ITEM"
+          },
+          {
+            "id": "Slot4",
+            "x": 20,
+            "layers": [
+              {
+                "variable_name": "$_LIST_ITEM",
+                "x": 46,
+                "y": 176,
+                "string_template": {
+                  "text_size": "medium",
+                  "text_color_palette": "green",
+                  "max_chars": 20,
+                  "wrap_text": false,
+                  "max_lines": 1
+                }
+              },
+              {
+                "image_path": "assets/folder.png",
+                "x": 19,
+                "y": 178,
+                "recolor_palette": "yellow"
+              }
+            ],
+            "selected_layers": [
+              {
+                "image_path": "assets/shard/bar_orange_288x26.png",
+                "x": 5,
+                "y": 170
+              },
+              {
+                "variable_name": "$_LIST_ITEM",
+                "x": 46,
+                "y": 176,
+                "string_template": {
+                  "text_size": "medium",
+                  "text_color_palette": "yellow",
+                  "max_chars": 20,
+                  "wrap_text": false,
+                  "max_lines": 1
+                }
+              },
+              {
+                "image_path": "assets/folder.png",
+                "x": 19,
+                "y": 178,
+                "recolor_palette": "green"
+              }
+            ],
+            "target": "pager_portal_get_payloads_for_category_list",
+            "variable": "$_LIST_ITEM"
+          }
+        ]
+      }
+    ]
+  }
+}

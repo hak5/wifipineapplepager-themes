@@ -1,0 +1,500 @@
+{
+  "screen_name": "pineap_dashboard",
+  "status_bar": "default",
+  "windowed_canvas": false,
+  "cache_canvases": true,
+  "button_map": {
+    "a": "select",
+    "b": "back",
+    "up": "previous",
+    "down": "next",
+    "left": "select",
+    "right": "back"
+  },
+  "background": {
+    "layers": [
+      {
+        "image_path": "assets/pineap_bg.png",
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "background_color": {
+      "r": 12,
+      "g": 10,
+      "b": 31
+    }
+  },
+  "pages": [
+    {
+      "page_index": 0,
+      "menu_items": [
+        {
+          "id": "PineAP",
+          "layers": [
+            {
+              "text": "PineAP",
+              "x": 340,
+              "y": 50,
+              "text_color_palette": "blue"
+            },
+            {
+              "image_path": "assets/down.png",
+              "x": 458,
+              "y": 206,
+              "recolor_palette": "gray"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/rail_tab_0.png",
+              "x": 326,
+              "y": 43
+            },
+            {
+              "text": "PineAP",
+              "x": 340,
+              "y": 50,
+              "text_color_palette": "black"
+            },
+            {
+              "x": 20,
+              "y": 50,
+              "variable_name": "$_PINEAP_IMPERSONATE_NETWORKS",
+              "use_template": "disabled_toggle"
+            },
+            {
+              "x": 60,
+              "y": 50,
+              "text_color_palette": "gray",
+              "text": "Mimic Open Networks"
+            },
+            {
+              "x": 20,
+              "y": 85,
+              "variable_name": "$_PINEAP_COLLECT_NETWORKS",
+              "use_template": "disabled_toggle"
+            },
+            {
+              "x": 60,
+              "y": 85,
+              "text_color_palette": "gray",
+              "text": "Collect Probes"
+            },
+            {
+              "x": 20,
+              "y": 120,
+              "variable_name": "$_PINEAP_ADVERTISE_NETWORKS",
+              "use_template": "disabled_toggle"
+            },
+            {
+              "x": 60,
+              "y": 120,
+              "text_color_palette": "gray",
+              "text": "Advertise Networks"
+            },
+            {
+              "x": 20,
+              "y": 155,
+              "variable_name": "$_PINEAP_RANDOMIZE_MAC_ADDRESS",
+              "use_template": "disabled_toggle"
+            },
+            {
+              "x": 60,
+              "y": 155,
+              "text_color_palette": "gray",
+              "text": "Randomize Address"
+            },
+            {
+              "x": 20,
+              "y": 190,
+              "variable_name": "$_PINEAP_COLLECT_HANDSHAKES",
+              "use_template": "disabled_toggle"
+            },
+            {
+              "x": 60,
+              "y": 190,
+              "text_color_palette": "gray",
+              "text": "Collect Handshakes"
+            },
+            {
+              "image_path": "assets/down.png",
+              "x": 458,
+              "y": 206,
+              "recolor_palette": "gray"
+            }
+          ],
+          "x": 0,
+          "y": 0,
+          "target": "pineap_pineap_submenu"
+        },
+        {
+          "id": "Open AP",
+          "layers": [
+            {
+              "text": "Open AP",
+              "x": 340,
+              "y": 85,
+              "text_color_palette": "blue"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/rail_tab_1.png",
+              "x": 326,
+              "y": 78
+            },
+            {
+              "text": "Open AP",
+              "x": 340,
+              "y": 85,
+              "text_color_palette": "black"
+            },
+            {
+              "x": 20,
+              "y": 50,
+              "variable_name": "$_OPEN_AP_ENABLED",
+              "use_template": "disabled_toggle"
+            },
+            {
+              "x": 60,
+              "y": 50,
+              "text_color_palette": "gray",
+              "text": "Open AP"
+            },
+            {
+              "x": 20,
+              "y": 85,
+              "variable_name": "$_OPEN_AP_HIDDEN",
+              "use_template": "disabled_toggle"
+            },
+            {
+              "x": 60,
+              "y": 85,
+              "text_color_palette": "gray",
+              "text": "Hidden"
+            },
+            {
+              "x": 23,
+              "y": 124,
+              "image_path": "assets/disabled_keyboard.png"
+            },
+            {
+              "x": 60,
+              "y": 120,
+              "text_color_palette": "gray",
+              "text": "Network Name"
+            },
+            {
+              "x": 23,
+              "y": 159,
+              "image_path": "assets/disabled_keyboard.png"
+            },
+            {
+              "x": 60,
+              "y": 155,
+              "text_color_palette": "gray",
+              "text": "BSSID Override"
+            }
+          ],
+          "x": 0,
+          "y": 0,
+          "target": "pineap_openap_submenu"
+        },
+        {
+          "id": "Evil WPA",
+          "layers": [
+            {
+              "text": "Evil WPA",
+              "x": 340,
+              "y": 120,
+              "text_color_palette": "blue"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/rail_tab_2.png",
+              "x": 326,
+              "y": 113
+            },
+            {
+              "text": "Evil WPA",
+              "x": 340,
+              "y": 120,
+              "text_color_palette": "black"
+            },
+            {
+              "x": 20,
+              "y": 50,
+              "variable_name": "$_EVIL_WPA_ENABLED",
+              "use_template": "disabled_toggle"
+            },
+            {
+              "x": 60,
+              "y": 50,
+              "text_color_palette": "gray",
+              "text": "Evil WPA AP"
+            },
+            {
+              "x": 20,
+              "y": 85,
+              "variable_name": "$_EVIL_WPA_HIDDEN",
+              "use_template": "disabled_toggle"
+            },
+            {
+              "x": 60,
+              "y": 85,
+              "text_color_palette": "gray",
+              "text": "Hidden"
+            },
+            {
+              "image_path": "assets/wizard.png",
+              "x": 20,
+              "y": 120,
+              "recolor_palette": "gray"
+            },
+            {
+              "text": "Configuration",
+              "x": 60,
+              "y": 120,
+              "text_color_palette": "gray"
+            }
+          ],
+          "x": 0,
+          "y": 0,
+          "target": "pineap_evilwpa_submenu"
+        },
+        {
+          "id": "SSID Pool",
+          "layers": [
+            {
+              "text": "SSID Pool",
+              "x": 340,
+              "y": 155,
+              "text_color_palette": "blue"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/rail_tab_3.png",
+              "x": 326,
+              "y": 148
+            },
+            {
+              "text": "SSID Pool",
+              "x": 340,
+              "y": 155,
+              "text_color_palette": "black"
+            },
+            {
+              "x": 24,
+              "y": 55,
+              "image_path": "assets/menu_disabled.png"
+            },
+            {
+              "x": 60,
+              "y": 50,
+              "text_color_palette": "gray",
+              "text": "SSID Pool"
+            },
+            {
+              "x": 23,
+              "y": 89,
+              "image_path": "assets/disabled_keyboard.png"
+            },
+            {
+              "x": 60,
+              "y": 85,
+              "text_color_palette": "gray",
+              "text": "Add Network"
+            },
+            {
+              "x": 25,
+              "y": 125,
+              "image_path": "assets/disabled_warning.png"
+            },
+            {
+              "x": 60,
+              "y": 120,
+              "text_color_palette": "gray",
+              "text": "Clear Networks"
+            }
+          ],
+          "x": 0,
+          "y": 0,
+          "target": "pineap_ssidpool_submenu"
+        },
+        {
+          "id": "Filters",
+          "layers": [
+            {
+              "text": "Filters",
+              "x": 340,
+              "y": 190,
+              "text_color_palette": "blue"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/rail_tab_4.png",
+              "x": 326,
+              "y": 183
+            },
+            {
+              "text": "Filters",
+              "x": 340,
+              "y": 190,
+              "text_color_palette": "black"
+            },
+            {
+              "x": 20,
+              "y": 50,
+              "text_color_palette": "gray",
+              "text": "Client Filter:"
+            },
+            {
+              "variable_name": "$_FILTER_CLIENT_MODE",
+              "x": 220,
+              "y": 50,
+              "toggle_template": {
+                "enabled": [
+                  {
+                    "text": "Allow",
+                    "text_size": "medium",
+                    "text_color_palette": "gray",
+                    "center_text_within": {
+                      "draw_bounds": false,
+                      "start_x": 360,
+                      "end_x": 440,
+                      "start_y": 45,
+                      "end_y": 71
+                    }
+                  }
+                ],
+                "disabled": [
+                  {
+                    "text": "Deny",
+                    "text_size": "medium",
+                    "text_color_palette": "gray",
+                    "center_text_within": {
+                      "draw_bounds": false,
+                      "start_x": 360,
+                      "end_x": 440,
+                      "start_y": 45,
+                      "end_y": 71
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "x": 24,
+              "y": 90,
+              "image_path": "assets/menu_disabled.png"
+            },
+            {
+              "x": 60,
+              "y": 85,
+              "text_color_palette": "gray",
+              "text": "Allowed Client List"
+            },
+            {
+              "x": 24,
+              "y": 125,
+              "image_path": "assets/menu_disabled.png"
+            },
+            {
+              "x": 60,
+              "y": 120,
+              "text_color_palette": "gray",
+              "text": "Denied Client List"
+            },
+            {
+              "x": 23,
+              "y": 159,
+              "image_path": "assets/disabled_keyboard.png"
+            },
+            {
+              "x": 60,
+              "y": 155,
+              "text_color_palette": "gray",
+              "text": "Add Allowed Client"
+            },
+            {
+              "x": 23,
+              "y": 194,
+              "image_path": "assets/disabled_keyboard.png"
+            },
+            {
+              "x": 60,
+              "y": 190,
+              "text_color_palette": "gray",
+              "text": "Add Denied Client"
+            }
+          ],
+          "x": 0,
+          "y": 0,
+          "target": "pineap_filters_submenu"
+        }
+      ]
+    },
+    {
+      "page_index": 1,
+      "menu_items": [
+        {
+          "id": "Clients",
+          "layers": [
+            {
+              "text": "Clients",
+              "x": 340,
+              "y": 50,
+              "text_color_palette": "blue"
+            },
+            {
+              "image_path": "assets/up.png",
+              "x": 458,
+              "y": 52,
+              "recolor_palette": "medium_gray"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/rail_tab_0.png",
+              "x": 326,
+              "y": 43
+            },
+            {
+              "text": "Clients",
+              "x": 340,
+              "y": 50,
+              "text_color_palette": "black"
+            },
+            {
+              "image_path": "assets/up.png",
+              "x": 458,
+              "y": 52,
+              "recolor_palette": "medium_gray"
+            },
+            {
+              "text": "Click to view\n\nconnected clients",
+              "x": 56,
+              "y": 60,
+              "text_color_palette": "gray",
+              "center_text_within": {
+                "draw_bounds": false,
+                "start_x": 50,
+                "end_x": 290,
+                "start_y": 50,
+                "end_y": 200
+              }
+            }
+          ],
+          "x": 0,
+          "y": 0,
+          "target": "pineap_clients_list",
+          "variable": "$_PINEAPPLE_CLIENTS"
+        }
+      ]
+    }
+  ]
+}

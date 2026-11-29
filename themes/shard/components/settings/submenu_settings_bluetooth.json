@@ -1,0 +1,399 @@
+{
+  "screen_name": "settings_bluetooth_submenu",
+  "status_bar": "network",
+  "windowed_canvas": false,
+  "cache_canvases": false,
+  "button_map": {
+    "a": "select",
+    "b": "back",
+    "up": "previous",
+    "down": "next",
+    "left": "noop",
+    "right": "back"
+  },
+  "background": {
+    "layers": [
+      {
+        "image_path": "assets/settings_bg.png",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "text": "General",
+        "x": 340,
+        "y": 50,
+        "text_color_palette": "gray"
+      },
+      {
+        "text": "Display",
+        "x": 340,
+        "y": 85,
+        "text_color_palette": "gray"
+      },
+      {
+        "text": "Ringtone",
+        "x": 340,
+        "y": 120,
+        "text_color_palette": "gray"
+      },
+      {
+        "image_path": "assets/shard/rail_tab_3.png",
+        "x": 326,
+        "y": 148
+      },
+      {
+        "text": "Network",
+        "x": 340,
+        "y": 155,
+        "text_color_palette": "black"
+      },
+      {
+        "text": "System",
+        "x": 340,
+        "y": 190,
+        "text_color_palette": "gray"
+      },
+      {
+        "image_path": "assets/help.png",
+        "x": 172,
+        "y": 11,
+        "recolor_palette": "gray"
+      },
+      {
+        "text": ">",
+        "x": 186,
+        "y": 9,
+        "text_size": "small",
+        "text_color_palette": "gray"
+      }
+    ],
+    "background_color": {
+      "r": 12,
+      "g": 10,
+      "b": 31
+    }
+  },
+  "pages": [
+    {
+      "page_index": 0,
+      "menu_items": [
+        {
+          "id": "BT Scan Mode",
+          "x": 170,
+          "y": 50,
+          "layers": [
+            {
+              "image_path": "assets/menu.png",
+              "x": -146,
+              "y": 5
+            },
+            {
+              "variable_name": "$_BT_SCAN_MODE",
+              "x": 20,
+              "string_template": {
+                "text_color_palette": "red"
+              }
+            },
+            {
+              "text": "Scan Mode",
+              "x": -110,
+              "text_color_palette": "blue"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_yellow_312x29.png",
+              "x": -160,
+              "y": -6
+            },
+            {
+              "image_path": "assets/menu.png",
+              "x": -146,
+              "y": 5
+            },
+            {
+              "variable_name": "$_BT_SCAN_MODE",
+              "x": 20,
+              "string_template": {
+                "text_color_palette": "red"
+              }
+            },
+            {
+              "text": "Scan Mode",
+              "x": -110,
+              "text_color_palette": "yellow"
+            }
+          ],
+          "target": "option_dialog",
+          "variable": "$_BT_SCAN_MODE",
+          "button_map": {
+            "left": "target settings_bluetooth_submenu_explained Scan Mode"
+          }
+        },
+        {
+          "id": "BT Active Scan",
+          "x": 170,
+          "y": 85,
+          "layers": [
+            {
+              "variable_name": "$_BT_ACTIVE_SCAN",
+              "use_template": "toggle",
+              "x": -150
+            },
+            {
+              "text": "Active Scan",
+              "x": -110,
+              "text_color_palette": "blue"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_yellow_312x29.png",
+              "x": -164,
+              "y": -6
+            },
+            {
+              "variable_name": "$_BT_ACTIVE_SCAN",
+              "use_template": "toggle",
+              "x": -150
+            },
+            {
+              "text": "Active Scan",
+              "x": -110,
+              "text_color_palette": "yellow"
+            }
+          ],
+          "target": "inline_toggle",
+          "variable": "$_BT_ACTIVE_SCAN",
+          "button_map": {
+            "left": "target settings_bluetooth_submenu_explained Active Scan"
+          }
+        },
+        {
+          "id": "BT Name Lookup",
+          "x": 170,
+          "y": 120,
+          "layers": [
+            {
+              "variable_name": "$_BT_NAME_LOOKUP",
+              "use_template": "toggle",
+              "x": -150
+            },
+            {
+              "text": "Name Lookup",
+              "x": -110,
+              "text_color_palette": "blue"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_yellow_312x29.png",
+              "x": -164,
+              "y": -6
+            },
+            {
+              "variable_name": "$_BT_NAME_LOOKUP",
+              "use_template": "toggle",
+              "x": -150
+            },
+            {
+              "text": "Name Lookup",
+              "x": -110,
+              "text_color_palette": "yellow"
+            }
+          ],
+          "target": "inline_toggle",
+          "variable": "$_BT_NAME_LOOKUP",
+          "button_map": {
+            "left": "target settings_bluetooth_submenu_explained Name Lookup"
+          }
+        },
+        {
+          "id": "Classic Sweep",
+          "x": 170,
+          "y": 155,
+          "layers": [
+            {
+              "image_path": "assets/menu.png",
+              "x": -146,
+              "y": 5
+            },
+            {
+              "text": "Classic Sweep",
+              "x": -110,
+              "text_color_palette": "blue"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_yellow_312x29.png",
+              "x": -160,
+              "y": -6
+            },
+            {
+              "image_path": "assets/menu.png",
+              "x": -146,
+              "y": 5
+            },
+            {
+              "text": "Classic Sweep",
+              "x": -110,
+              "text_color_palette": "yellow"
+            }
+          ],
+          "target": "option_dialog",
+          "variable": "$_BT_CLASSIC_SWEEP",
+          "button_map": {
+            "left": "target settings_bluetooth_submenu_explained Classic Sweep"
+          }
+        },
+        {
+          "id": "Scan Coded PHY",
+          "x": 170,
+          "y": 190,
+          "layers": [
+            {
+              "variable_name": "$_BT_CODED_PHY",
+              "use_template": "toggle",
+              "x": -150
+            },
+            {
+              "text": "Scan Coded PHY",
+              "x": -110,
+              "text_color_palette": "blue"
+            },
+            {
+              "image_path": "assets/down.png",
+              "x": -166,
+              "y": 16,
+              "recolor_palette": "gray"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_yellow_312x29.png",
+              "x": -164,
+              "y": -6
+            },
+            {
+              "variable_name": "$_BT_CODED_PHY",
+              "use_template": "toggle",
+              "x": -150
+            },
+            {
+              "text": "Scan Coded PHY",
+              "x": -110,
+              "text_color_palette": "yellow"
+            },
+            {
+              "image_path": "assets/down.png",
+              "x": -166,
+              "y": 16,
+              "recolor_palette": "gray"
+            }
+          ],
+          "target": "inline_toggle",
+          "variable": "$_BT_CODED_PHY",
+          "button_map": {
+            "left": "target settings_bluetooth_submenu_explained Scan Coded PHY"
+          }
+        }
+      ]
+    },
+    {
+      "page_index": 1,
+      "menu_items": [
+        {
+          "id": "Save to BT DB",
+          "x": 170,
+          "y": 50,
+          "layers": [
+            {
+              "variable_name": "$_BT_PERSIST_DB",
+              "use_template": "toggle",
+              "x": -150
+            },
+            {
+              "text": "Save to DB",
+              "x": -110,
+              "text_color_palette": "blue"
+            },
+            {
+              "image_path": "assets/up.png",
+              "x": -166,
+              "y": 2,
+              "recolor_palette": "gray"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_yellow_320x29.png",
+              "x": -170,
+              "y": -6
+            },
+            {
+              "variable_name": "$_BT_PERSIST_DB",
+              "use_template": "toggle",
+              "x": -150
+            },
+            {
+              "text": "Save to DB",
+              "x": -110,
+              "text_color_palette": "yellow"
+            },
+            {
+              "image_path": "assets/up.png",
+              "x": -166,
+              "y": 2,
+              "recolor_palette": "gray"
+            }
+          ],
+          "target": "inline_toggle",
+          "variable": "$_BT_PERSIST_DB",
+          "button_map": {
+            "left": "target settings_bluetooth_submenu_explained Save to DB"
+          }
+        },
+        {
+          "id": "Ignore Random",
+          "x": 170,
+          "y": 85,
+          "layers": [
+            {
+              "variable_name": "$_BT_DISCARD_RANDOM",
+              "use_template": "toggle",
+              "x": -150
+            },
+            {
+              "text": "Ignore Random",
+              "x": -110,
+              "text_color_palette": "blue"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_yellow_312x29.png",
+              "x": -164,
+              "y": -6
+            },
+            {
+              "variable_name": "$_BT_DISCARD_RANDOM",
+              "use_template": "toggle",
+              "x": -150
+            },
+            {
+              "text": "Ignore Random",
+              "x": -110,
+              "text_color_palette": "yellow"
+            }
+          ],
+          "target": "inline_toggle",
+          "variable": "$_BT_DISCARD_RANDOM",
+          "button_map": {
+            "left": "target settings_bluetooth_submenu_explained Ignore Random"
+          }
+        }
+      ]
+    }
+  ]
+}
