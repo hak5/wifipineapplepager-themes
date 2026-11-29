@@ -1,0 +1,199 @@
+{
+  "screen_name": "pineap_evilwpa_submenu",
+  "status_bar": "default",
+  "windowed_canvas": false,
+  "cache_canvases": false,
+  "button_map": {
+    "a": "select",
+    "b": "back",
+    "up": "previous",
+    "down": "next",
+    "left": "noop",
+    "right": "back"
+  },
+  "background": {
+    "layers": [
+      {
+        "image_path": "assets/pineap_bg.png",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "text": "PineAP",
+        "x": 340,
+        "y": 50,
+        "text_color_palette": "gray"
+      },
+      {
+        "text": "Open AP",
+        "x": 340,
+        "y": 85,
+        "text_color_palette": "gray"
+      },
+      {
+        "text": "Evil WPA",
+        "x": 340,
+        "y": 120,
+        "text_color_palette": "gray"
+      },
+      {
+        "image_path": "assets/shard/rail_tab_3.png",
+        "x": 326,
+        "y": 148
+      },
+      {
+        "text": "SSID Pool",
+        "x": 340,
+        "y": 155,
+        "text_color_palette": "black"
+      },
+      {
+        "text": "Filters",
+        "x": 340,
+        "y": 190,
+        "text_color_palette": "gray"
+      },
+      {
+        "image_path": "assets/help.png",
+        "x": 172,
+        "y": 11,
+        "recolor_palette": "gray"
+      },
+      {
+        "text": ">",
+        "x": 186,
+        "y": 9,
+        "text_size": "small",
+        "text_color_palette": "gray"
+      }
+    ],
+    "background_color": {
+      "r": 12,
+      "g": 10,
+      "b": 31
+    }
+  },
+  "pages": [
+    {
+      "page_index": 0,
+      "menu_items": [
+        {
+          "id": "SSID Pool",
+          "x": 170,
+          "y": 50,
+          "layers": [
+            {
+              "image_path": "assets/menu.png",
+              "x": -146,
+              "y": 5
+            },
+            {
+              "text": "SSID Pool",
+              "x": -110,
+              "text_color_palette": "blue"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_green_312x29.png",
+              "x": -160,
+              "y": -6
+            },
+            {
+              "image_path": "assets/menu.png",
+              "x": -146,
+              "y": 5
+            },
+            {
+              "text": "SSID Pool",
+              "x": -110,
+              "text_color_palette": "yellow"
+            }
+          ],
+          "target": "pineap_ssid_pool_list",
+          "variable": "$_PINEAP_SSID_POOL_LIST",
+          "button_map": {
+            "left": "target pineap_ssidpool_submenu_explained SSID Pool"
+          }
+        },
+        {
+          "id": "Add Network",
+          "x": 170,
+          "y": 85,
+          "layers": [
+            {
+              "image_path": "assets/keyboard.png",
+              "x": -147,
+              "y": 4
+            },
+            {
+              "text": "Add Network",
+              "x": -110,
+              "text_color_palette": "blue"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_green_312x29.png",
+              "x": -161,
+              "y": -6
+            },
+            {
+              "image_path": "assets/keyboard.png",
+              "x": -147,
+              "y": 4
+            },
+            {
+              "text": "Add Network",
+              "x": -110,
+              "text_color_palette": "yellow"
+            }
+          ],
+          "target": "edit_string_dialog",
+          "variable": "$_PINEAP_SSID_POOL_ADD",
+          "button_map": {
+            "left": "target pineap_ssidpool_submenu_explained Add Network"
+          }
+        },
+        {
+          "id": "Clear Pool",
+          "x": 170,
+          "y": 120,
+          "layers": [
+            {
+              "image_path": "assets/warning.png",
+              "x": -145,
+              "y": 5
+            },
+            {
+              "text": "Clear Networks",
+              "x": -110,
+              "text_color_palette": "blue"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_green_308x29.png",
+              "x": -159,
+              "y": -6
+            },
+            {
+              "image_path": "assets/warning.png",
+              "x": -145,
+              "y": 5
+            },
+            {
+              "text": "Clear Networks",
+              "x": -110,
+              "text_color_palette": "yellow"
+            }
+          ],
+          "target": "function_clear_pineap_ssid_pool_list",
+          "button_map": {
+            "left": "target pineap_ssidpool_submenu_explained Clear Pool"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "screen_name": "settings_gps_submenu",
+  "status_bar": "gps",
+  "windowed_canvas": false,
+  "cache_canvases": false,
+  "button_map": {
+    "a": "select",
+    "b": "back",
+    "up": "previous",
+    "down": "next",
+    "left": "noop",
+    "right": "back"
+  },
+  "background": {
+    "layers": [
+      {
+        "image_path": "assets/settings_bg.png",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "text": "Clock",
+        "x": 340,
+        "y": 50,
+        "text_color_palette": "gray"
+      },
+      {
+        "image_path": "assets/shard/rail_tab_1.png",
+        "x": 326,
+        "y": 78
+      },
+      {
+        "text": "GPS",
+        "x": 340,
+        "y": 85,
+        "text_color_palette": "black"
+      },
+      {
+        "text": "Updates",
+        "x": 340,
+        "y": 120,
+        "text_color_palette": "gray"
+      },
+      {
+        "text": "Help",
+        "x": 340,
+        "y": 155,
+        "text_color_palette": "gray"
+      },
+      {
+        "text": "About",
+        "x": 340,
+        "y": 190,
+        "text_color_palette": "gray"
+      }
+    ],
+    "background_color": {
+      "r": 12,
+      "g": 10,
+      "b": 31
+    }
+  },
+  "pages": [
+    {
+      "page_index": 0,
+      "menu_items": [
+        {
+          "id": "Status",
+          "x": 170,
+          "y": 50,
+          "unselectable": true,
+          "layers": [
+            {
+              "x": -152,
+              "text": "Status:",
+              "text_size": "large",
+              "text_color_palette": "medium_gray",
+              "y": -8
+            },
+            {
+              "variable_name": "$_GPS_READINESS",
+              "x": -1,
+              "string_template": {
+                "text_size": "small",
+                "text_color_palette": "gray"
+              },
+              "y": 4
+            }
+          ]
+        },
+        {
+          "id": "LatLon",
+          "x": 170,
+          "y": 77,
+          "unselectable": true,
+          "layers": [
+            {
+              "x": -150,
+              "text": "Lat:",
+              "text_size": "medium",
+              "text_color_palette": "medium_gray",
+              "y": 1
+            },
+            {
+              "variable_name": "$_GPS_LAT",
+              "x": -90,
+              "string_template": {
+                "text_size": "medium",
+                "text_color_palette": "gray"
+              },
+              "y": 1
+            },
+            {
+              "x": 10,
+              "text": "Lon:",
+              "text_size": "medium",
+              "text_color_palette": "medium_gray",
+              "y": 1
+            },
+            {
+              "variable_name": "$_GPS_LON",
+              "x": 70,
+              "string_template": {
+                "text_size": "medium",
+                "text_color_palette": "gray"
+              },
+              "y": 1
+            }
+          ]
+        },
+        {
+          "id": "ConnType",
+          "x": 170,
+          "y": 133,
+          "unselectable": true,
+          "layers": [
+            {
+              "x": -150,
+              "text": "Connected:",
+              "text_size": "small",
+              "text_color_palette": "medium_gray",
+              "y": -23
+            },
+            {
+              "variable_name": "$_GPS_CONNECTED",
+              "x": -40,
+              "string_template": {
+                "text_size": "small",
+                "text_color_palette": "gray"
+              },
+              "y": -23,
+              "center_text_within": {
+                "draw_bounds": false,
+                "start_x": 130,
+                "end_x": 156,
+                "start_y": 110,
+                "end_y": 123
+              }
+            },
+            {
+              "x": 10,
+              "text": "Type:",
+              "text_size": "small",
+              "text_color_palette": "medium_gray",
+              "y": -23
+            },
+            {
+              "variable_name": "$_GPS_PROTOCOL",
+              "x": 86,
+              "string_template": {
+                "text_size": "small",
+                "text_color_palette": "gray"
+              },
+              "y": -23,
+              "center_text_within": {
+                "draw_bounds": false,
+                "start_x": 256,
+                "end_x": 291,
+                "start_y": 110,
+                "end_y": 123
+              }
+            }
+          ]
+        },
+        {
+          "id": "SatsQual",
+          "x": 170,
+          "y": 163,
+          "unselectable": true,
+          "layers": [
+            {
+              "x": -150,
+              "text": "Satellites:",
+              "text_size": "small",
+              "text_color_palette": "medium_gray",
+              "y": -30
+            },
+            {
+              "variable_name": "$_GPS_SATS_TRACKED",
+              "x": -32,
+              "string_template": {
+                "text_size": "small",
+                "text_color_palette": "gray"
+              },
+              "y": -30,
+              "center_text_within": {
+                "draw_bounds": false,
+                "start_x": 138,
+                "end_x": 146,
+                "start_y": 133,
+                "end_y": 146
+              }
+            },
+            {
+              "x": 10,
+              "text": "Quality:",
+              "text_size": "small",
+              "text_color_palette": "medium_gray",
+              "y": -30
+            },
+            {
+              "variable_name": "$_GPS_SIGNAL_QUALITY",
+              "x": 91,
+              "string_template": {
+                "text_size": "small",
+                "text_color_palette": "gray"
+              },
+              "y": -30,
+              "center_text_within": {
+                "draw_bounds": false,
+                "start_x": 261,
+                "end_x": 287,
+                "start_y": 133,
+                "end_y": 146
+              }
+            }
+          ]
+        },
+        {
+          "id": "advanced",
+          "x": 170,
+          "y": 190,
+          "layers": [
+            {
+              "image_path": "assets/menu.png",
+              "x": -146,
+              "y": 5
+            },
+            {
+              "text": "Advanced Settings",
+              "x": -110,
+              "text_color_palette": "blue"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_yellow_312x20.png",
+              "x": -160,
+              "y": -6
+            },
+            {
+              "image_path": "assets/menu.png",
+              "x": -146,
+              "y": 5
+            },
+            {
+              "text": "Advanced Settings",
+              "x": -117,
+              "text_color_palette": "yellow"
+            }
+          ],
+          "target": "settings_gps_advanced"
+        },
+        {
+          "id": "SatsQual_copy",
+          "x": 249,
+          "y": 181,
+          "unselectable": true,
+          "layers": [
+            {
+              "x": -229,
+              "text": "Precision:",
+              "text_size": "small",
+              "text_color_palette": "medium_gray",
+              "y": -24
+            },
+            {
+              "variable_name": "$_GPS_ACCURACY",
+              "x": -118,
+              "string_template": {
+                "text_size": "small",
+                "text_color_palette": "medium_gray"
+              },
+              "y": -24,
+              "center_text_within": {
+                "draw_bounds": false,
+                "start_x": 131,
+                "end_x": 157,
+                "start_y": 157,
+                "end_y": 170
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

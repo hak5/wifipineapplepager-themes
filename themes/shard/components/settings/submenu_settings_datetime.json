@@ -1,0 +1,406 @@
+{
+  "screen_name": "settings_datetime_submenu",
+  "status_bar": "default",
+  "windowed_canvas": false,
+  "cache_canvases": false,
+  "button_map": {
+    "a": "select",
+    "b": "back",
+    "up": "previous",
+    "down": "next",
+    "left": "noop",
+    "right": "back"
+  },
+  "background": {
+    "layers": [
+      {
+        "image_path": "assets/settings_bg.png",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "image_path": "assets/shard/rail_tab_0.png",
+        "x": 326,
+        "y": 43
+      },
+      {
+        "text": "Clock",
+        "x": 340,
+        "y": 50,
+        "text_color_palette": "black"
+      },
+      {
+        "text": "GPS",
+        "x": 340,
+        "y": 85,
+        "text_color_palette": "gray"
+      },
+      {
+        "text": "Updates",
+        "x": 340,
+        "y": 120,
+        "text_color_palette": "gray"
+      },
+      {
+        "text": "Help",
+        "x": 340,
+        "y": 155,
+        "text_color_palette": "gray"
+      },
+      {
+        "text": "About",
+        "x": 340,
+        "y": 190,
+        "text_color_palette": "gray"
+      }
+    ],
+    "background_color": {
+      "r": 12,
+      "g": 10,
+      "b": 31
+    }
+  },
+  "pages": [
+    {
+      "page_index": 0,
+      "menu_items": [
+        {
+          "id": "Date/Time",
+          "x": 170,
+          "y": 50,
+          "unselectable": true,
+          "layers": [
+            {
+              "variable_name": "$_DATETIME",
+              "string_template": {
+                "text_size": "medium",
+                "text_color_palette": "blue",
+                "max_chars": 24,
+                "wrap_text": false,
+                "max_lines": 1
+              },
+              "x": -150
+            }
+          ]
+        },
+        {
+          "id": "24 Hour Clock",
+          "x": 170,
+          "y": 85,
+          "layers": [
+            {
+              "variable_name": "$_CLOCK_24HR",
+              "use_template": "toggle",
+              "x": -150
+            },
+            {
+              "text": "24 Hour Clock",
+              "x": -110,
+              "text_color_palette": "blue"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_yellow_312x29.png",
+              "x": -164,
+              "y": -6
+            },
+            {
+              "variable_name": "$_CLOCK_24HR",
+              "use_template": "toggle",
+              "x": -150
+            },
+            {
+              "text": "24 Hour Clock",
+              "x": -110,
+              "text_color_palette": "yellow"
+            }
+          ],
+          "target": "inline_toggle",
+          "variable": "$_CLOCK_24HR"
+        },
+        {
+          "id": "Timezone",
+          "x": 170,
+          "y": 120,
+          "layers": [
+            {
+              "image_path": "assets/menu.png",
+              "x": -146,
+              "y": 5
+            },
+            {
+              "text": "Timezone",
+              "x": -110,
+              "text_color_palette": "blue"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_yellow_312x29.png",
+              "x": -160,
+              "y": -6
+            },
+            {
+              "image_path": "assets/menu.png",
+              "x": -146,
+              "y": 5
+            },
+            {
+              "text": "Timezone",
+              "x": -110,
+              "text_color_palette": "yellow"
+            }
+          ],
+          "target": "option_dialog",
+          "variable": "$_TIMEZONE"
+        },
+        {
+          "id": "Year",
+          "x": 170,
+          "y": 155,
+          "layers": [
+            {
+              "image_path": "assets/keyboard.png",
+              "x": -147,
+              "y": 4
+            },
+            {
+              "text": "Year",
+              "x": -110,
+              "text_color_palette": "blue"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_yellow_312x29.png",
+              "x": -161,
+              "y": -6
+            },
+            {
+              "image_path": "assets/keyboard.png",
+              "x": -147,
+              "y": 4
+            },
+            {
+              "text": "Year",
+              "x": -110,
+              "text_color_palette": "yellow"
+            }
+          ],
+          "target": "edit_number_dialog",
+          "variable": "$_YEAR"
+        },
+        {
+          "id": "Month",
+          "x": 170,
+          "y": 190,
+          "layers": [
+            {
+              "image_path": "assets/keyboard.png",
+              "x": -147,
+              "y": 4
+            },
+            {
+              "text": "Month",
+              "x": -110,
+              "text_color_palette": "blue"
+            },
+            {
+              "image_path": "assets/down.png",
+              "x": -166,
+              "y": 16,
+              "recolor_palette": "gray"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_yellow_312x29.png",
+              "x": -161,
+              "y": -6
+            },
+            {
+              "image_path": "assets/keyboard.png",
+              "x": -147,
+              "y": 4
+            },
+            {
+              "text": "Month",
+              "x": -110,
+              "text_color_palette": "yellow"
+            },
+            {
+              "image_path": "assets/down.png",
+              "x": -166,
+              "y": 16,
+              "recolor_palette": "gray"
+            }
+          ],
+          "target": "edit_number_dialog",
+          "variable": "$_MONTH"
+        }
+      ]
+    },
+    {
+      "page_index": 1,
+      "menu_items": [
+        {
+          "id": "Day",
+          "x": 170,
+          "y": 50,
+          "layers": [
+            {
+              "image_path": "assets/keyboard.png",
+              "x": -147,
+              "y": 4
+            },
+            {
+              "text": "Day",
+              "x": -110,
+              "text_color_palette": "blue"
+            },
+            {
+              "image_path": "assets/up.png",
+              "x": -166,
+              "y": 2,
+              "recolor_palette": "gray"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_yellow_320x29.png",
+              "x": -170,
+              "y": -6
+            },
+            {
+              "image_path": "assets/keyboard.png",
+              "x": -147,
+              "y": 4
+            },
+            {
+              "text": "Day",
+              "x": -110,
+              "text_color_palette": "yellow"
+            },
+            {
+              "image_path": "assets/up.png",
+              "x": -166,
+              "y": 2,
+              "recolor_palette": "gray"
+            }
+          ],
+          "target": "edit_number_dialog",
+          "variable": "$_DAY"
+        },
+        {
+          "id": "Hour",
+          "x": 170,
+          "y": 85,
+          "layers": [
+            {
+              "image_path": "assets/keyboard.png",
+              "x": -147,
+              "y": 4
+            },
+            {
+              "text": "Hour",
+              "x": -110,
+              "text_color_palette": "blue"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_yellow_312x29.png",
+              "x": -161,
+              "y": -6
+            },
+            {
+              "image_path": "assets/keyboard.png",
+              "x": -147,
+              "y": 4
+            },
+            {
+              "text": "Hour",
+              "x": -110,
+              "text_color_palette": "yellow"
+            }
+          ],
+          "target": "edit_number_dialog",
+          "variable": "$_HOUR"
+        },
+        {
+          "id": "Minute",
+          "x": 170,
+          "y": 120,
+          "layers": [
+            {
+              "image_path": "assets/keyboard.png",
+              "x": -147,
+              "y": 4
+            },
+            {
+              "text": "Minute",
+              "x": -110,
+              "text_color_palette": "blue"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_yellow_312x29.png",
+              "x": -161,
+              "y": -6
+            },
+            {
+              "image_path": "assets/keyboard.png",
+              "x": -147,
+              "y": 4
+            },
+            {
+              "text": "Minute",
+              "x": -110,
+              "text_color_palette": "yellow"
+            }
+          ],
+          "target": "edit_number_dialog",
+          "variable": "$_MINUTE"
+        },
+        {
+          "id": "Second",
+          "x": 170,
+          "y": 155,
+          "layers": [
+            {
+              "image_path": "assets/keyboard.png",
+              "x": -147,
+              "y": 4
+            },
+            {
+              "text": "Second",
+              "x": -110,
+              "text_color_palette": "blue"
+            }
+          ],
+          "selected_layers": [
+            {
+              "image_path": "assets/shard/bar_yellow_312x29.png",
+              "x": -161,
+              "y": -6
+            },
+            {
+              "image_path": "assets/keyboard.png",
+              "x": -147,
+              "y": 4
+            },
+            {
+              "text": "Second",
+              "x": -110,
+              "text_color_palette": "yellow"
+            }
+          ],
+          "target": "edit_number_dialog",
+          "variable": "$_SECOND"
+        }
+      ]
+    }
+  ]
+}
