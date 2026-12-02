@@ -21,11 +21,11 @@
           "id": "osl0",
           "selected_layers": [
             {
-              "x":0, "y":0, "text_color_palette": "green", "text_size": "small", "max_chars": 256, "wrap_text": true, "max_lines": 25,              
+              "x":0, "y":0, "text_color_palette": "cyan", "text_size": "small", "max_chars": 256, "wrap_text": true, "max_lines": 25,              
               "text": "Open Source Licenses"
             },
             {
-              "x":415, "y":0, "text_color_palette": "green", "text_size": "small", "max_chars": 256, "wrap_text": true, "max_lines": 25,              
+              "x":415, "y":0, "text_color_palette": "cyan", "text_size": "small", "max_chars": 256, "wrap_text": true, "max_lines": 25,              
               "text": "1 of 2"
             },
             {
@@ -44,11 +44,11 @@
           "id": "osl1",
           "selected_layers": [
             {
-              "x":0, "y":0, "text_color_palette": "green", "text_size": "small", "max_chars": 256, "wrap_text": true, "max_lines": 25,              
+              "x":0, "y":0, "text_color_palette": "cyan", "text_size": "small", "max_chars": 256, "wrap_text": true, "max_lines": 25,              
               "text": "Open Source Licenses"
             },
             {
-              "x":415, "y":0, "text_color_palette": "green", "text_size": "small", "max_chars": 256, "wrap_text": true, "max_lines": 25,              
+              "x":415, "y":0, "text_color_palette": "cyan", "text_size": "small", "max_chars": 256, "wrap_text": true, "max_lines": 25,              
               "text": "2 of 2"
             },
             {
