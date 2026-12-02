@@ -5,7 +5,7 @@
   "cache_canvases": true,
   "background": {
     "layers": [
-      { "image_path": "assets/alerts_dashboard/alerts_bg.png", "x": 0, "y": 0 },
+      { "image_path": "assets/screen_bg.png", "x": 0, "y": 0 },
       { "text": "Alerts", "text_size": "large", "text_color_palette": "cyan", "x": 5 }
     ],
     "background_color": { "r": 0, "g": 0, "b": 0 }

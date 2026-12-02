@@ -13,7 +13,7 @@
   },
   "background": {
     "layers": [
-      { "image_path": "assets/blank_recon_bg.png", "x": 0, "y": 0 },
+      { "image_path": "assets/screen_bg.png", "x": 0, "y": 0 },
       { "text": "Settings", "x": 10, "y": 4, "text_size": "small", "text_color_palette": "soft_white" },
       { "text": "General", "x": 10, "y": 18, "text_color_palette": "blue" },
       { "image_path": "assets/divright.png", "x": 312, "y": 56 }

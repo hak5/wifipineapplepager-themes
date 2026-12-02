@@ -13,7 +13,7 @@
   },
   "background": {
     "layers": [
-      { "image_path": "assets/blank_recon_bg.png", "x": 0, "y": 0 },
+      { "image_path": "assets/screen_bg.png", "x": 0, "y": 0 },
       { "image_path": "assets/divider.png", "x": 200, "y": 65 },
       { "text": "Client", "x": 15, "y": 4, "text_size": "medium", "text_color_palette": "cyan" },
 

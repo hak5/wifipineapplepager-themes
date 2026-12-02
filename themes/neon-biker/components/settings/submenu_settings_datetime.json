@@ -13,7 +13,7 @@
   },
   "background": {
     "layers": [
-      { "image_path": "assets/settings_bg.png", "x": 0, "y": 0 },
+      { "image_path": "assets/screen_bg.png", "x": 0, "y": 0 },
       { "image_path": "assets/divright.png", "x": 140, "y": 50 },
       { "text": "Clock", "x": 10, "y": 50,  "text_color_palette": "yellow" },
       { "text": "GPS",       "x": 10, "y": 85,  "text_color_palette": "soft_white" },
