@@ -5,8 +5,8 @@
   "cache_canvases": true,
   "background": {
     "layers": [
-      { "image_path": "assets/alerts_dashboard/alerts_bg.png", "x": 0, "y": 0 },
-      { "text": "Alerts", "text_size": "large", "text_color_palette": "green", "x": 5 }
+      { "image_path": "assets/screen_bg.png", "x": 0, "y": 0 },
+      { "text": "Alerts", "text_size": "large", "text_color_palette": "cyan", "x": 5 }
     ],
     "background_color": { "r": 0, "g": 0, "b": 0 }
   },
@@ -19,7 +19,7 @@
         {
           "id": "auth captured",
           "layers": [
-            { "text": "Evil AP Auth Captured", "x": 160, "y": 60, "text_color_palette": "green" }
+            { "text": "Evil AP Auth Captured", "x": 160, "y": 60, "text_color_palette": "cyan" }
           ],
           "selected_layers": [
             { "text": "Evil AP Auth Captured", "x": 160, "y": 60, "text_color_palette": "yellow" },
@@ -34,7 +34,7 @@
         {
           "id": "deauth flood",
           "layers": [
-            { "text": "Deauth Flood Detected", "x": 160, "y": 87, "text_color_palette": "green" }
+            { "text": "Deauth Flood Detected", "x": 160, "y": 87, "text_color_palette": "cyan" }
           ],
           "selected_layers": [
             { "text": "Deauth Flood Detected", "x": 160, "y": 87, "text_color_palette": "yellow" },
@@ -49,7 +49,7 @@
         {
           "id": "new client",
           "layers": [
-            { "text": "New Client Connected", "x": 160, "y": 118, "text_color_palette": "green" }
+            { "text": "New Client Connected", "x": 160, "y": 118, "text_color_palette": "cyan" }
           ],
           "selected_layers": [
             { "text": "New Client Connected", "x": 160, "y": 118, "text_color_palette": "yellow" },
@@ -64,7 +64,7 @@
         {
           "id": "handshake capture",
           "layers": [
-            { "text": "Handshake Captured", "x": 160, "y": 146, "text_color_palette": "green" }
+            { "text": "Handshake Captured", "x": 160, "y": 146, "text_color_palette": "cyan" }
           ],
           "selected_layers": [
             { "text": "Handshake Captured", "x": 160, "y": 146, "text_color_palette": "yellow" },
