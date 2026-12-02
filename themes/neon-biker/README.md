@@ -1,10 +1,19 @@
 # Neon Biker Theme
 
-An 80s synthwave and retrowave theme for the WiFi Pineapple Pager: neon colour,
-grid landscapes, and a cyberpunk aesthetic, built to stay readable on a 61 mm
-480x222 panel in daylight.
+An 80s synthwave and retrowave theme for the WiFi Pineapple Pager. Neon colour,
+grid landscapes, palm trees and a cyberpunk aesthetic.
 
 ![Dashboard Preview](assets/dashboard/neon_biker_bg.png)
+
+## ⚠️ Work in progress
+
+**This is still the first theme I've made**, so things may not function right.
+I'm learning as I go. Feedback and suggestions are welcome, and if you hit
+something broken please open an issue.
+
+I started by studying the original **wargames** theme to understand how Pager
+themes work, then rebuilt it with my own synthwave look. Thanks to Hak5 for
+making the theme system open enough to learn from.
 
 ## Compatibility
 
@@ -14,34 +23,19 @@ grid landscapes, and a cyberpunk aesthetic, built to stay readable on a 61 mm
 | **Theme framework** | 0.9 |
 | **Theme version** | 2.0.0 |
 
-Versions 1.x of this theme targeted framework 0.5 and firmware 1.x. If you are
-still on 1.x firmware, use a commit from before the 0.9 migration.
+Still on 1.x firmware? Use a commit from before the 0.9 migration.
 
 ## Features
 
-- Hot pink and cyan neon palette, 30 named colours
-- Synthwave grid plate behind every list and dashboard screen
-- Staggered dashboard icons with the section name set flush left
-- 12-frame boot animation built as a seamless loop
-- Spinning five-spoke wheel on the payload launch dialog
-- Custom battery indicator and status bars, 6 variants including Bluetooth recon
-- 151 components and 187 assets, covering 56 generic menus
-
-## Readability
-
-The original art leans on half-transparent scanline panels, which look right on
-a flat background and fall apart over a detailed one: the screen behind a dialog
-shows through the gaps and you end up reading two menus at once. Every panel in
-this theme is composited onto the palette black with a faint scanline, so the
-CRT texture survives but nothing bleeds through.
-
-Text was measured rather than eyeballed. Current worst case anywhere in the
-theme is 5.5:1, the red X on a Cancel button, which clears WCAG AA for large
-text. Most body text runs between 9:1 and 18:1.
+- Hot pink and cyan neon palette
+- Synthwave grid backdrop on every screen
+- Staggered dashboard icons with the section name alongside
+- Seamless looping boot animation
+- Spinning wheel on the payload launch dialog
+- Solid dark panels behind dialogs and menus, so text stays readable over the
+  grid art instead of fighting it
 
 ## Colour palette
-
-The full palette is 30 colours in `theme.json`. The ones that carry the look:
 
 | Colour | RGB | Hex | Usage |
 |-------|-----|-----|-------|
@@ -56,9 +50,7 @@ The full palette is 30 colours in `theme.json`. The ones that carry the look:
 | Soft white | 230, 230, 220 | `#E6E6DC` | List row labels |
 | Black | 10, 10, 20 | `#0A0A14` | Panel and dialog base |
 
-Assets are recoloured by the firmware on luminance, not per channel, so a cyan
-source asset and a white one both recolour cleanly. Keep source art bright and
-monochrome if you intend to recolour it.
+Full palette is in `theme.json`.
 
 ## Installation
 
@@ -72,38 +64,23 @@ Or over SSH:
 scp -r neon-biker root@172.16.52.1:/root/themes/
 ```
 
-To replace an existing copy without leaving stale assets behind:
-
-```bash
-scp -r neon-biker root@172.16.52.1:/root/themes/neon-biker.new \
-  && ssh root@172.16.52.1 "rm -rf /root/themes/neon-biker \
-     && mv /root/themes/neon-biker.new /root/themes/neon-biker \
-     && service pineapplepager restart"
-```
-
 Themes in `/root/` survive a firmware upgrade.
 
 ## Known issues
 
-- **The pre-theme boot splash cannot be themed.** The firmware loads its own
-  splash from `/rom/lib/pager/themes/wargames` before any theme is read. That
-  path is a read-only squashfs layer, so the stock animation shows for about a
-  second on every boot no matter what a theme does.
-- **51 shared components from 2.1.0 have not been adopted yet.** Some newer
-  submenu items are therefore unreachable, including Bluetooth Settings, GPS
-  Advanced Settings, Re-auth Client, WiGLE Mode, Censor Mode and Live Channel
-  View. Adopting them wholesale would overwrite customised components, so this
-  is a deliberate hold rather than an oversight.
-- **`buttons_locked.png` and `lock_screen.png` are still dim veils.** That is
-  intentional for a lock screen, but the red text on the pale padlock reads
-  poorly and is due a pass.
+- The splash screen before the theme loads cannot be changed. The firmware
+  loads its own from a read-only partition, so the stock animation shows for
+  about a second on every boot.
+- Some of the newer 2.1.0 submenus are not reachable yet, including Bluetooth
+  Settings, GPS Advanced Settings, WiGLE Mode and Live Channel View.
+- The buttons-locked screen is still hard to read.
 
 ## Roadmap
 
-- [ ] Targeted adoption of the 2.1.0 submenu components
-- [ ] Rework the buttons-locked screen for contrast
+- [ ] Pick up the remaining 2.1.0 submenus
+- [ ] Rework the buttons-locked screen
 - [ ] Custom menu icons with neon glow
-- [ ] More plate variations per screen group
+- [ ] More backdrop variations per screen group
 
 ## Credits
 
