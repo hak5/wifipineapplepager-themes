@@ -23,11 +23,11 @@
           "layers": [
             { "image_path": "assets/pager-16bit.png", "x": 10, "y": 10 },
             { "x": 25, "y": 100, "text_size": "small", "text_color_palette": "cyan", "text": "Welcome" },
-            { "x": 25, "y": 120, "text_size": "small", "text_color_palette": "gray", "text": "Notices" },
-            { "x": 25, "y": 140, "text_size": "small", "text_color_palette": "gray", "text": "PIN Code" },
-            { "x": 25, "y": 160, "text_size": "small", "text_color_palette": "gray", "text": "Password" },
-            { "x": 25, "y": 180, "text_size": "small", "text_color_palette": "gray", "text": "Timezone" },
-            { "x": 25, "y": 200, "text_size": "small", "text_color_palette": "gray", "text": "License" },
+            { "x": 25, "y": 120, "text_size": "small", "text_color_palette": "soft_white", "text": "Notices" },
+            { "x": 25, "y": 140, "text_size": "small", "text_color_palette": "soft_white", "text": "PIN Code" },
+            { "x": 25, "y": 160, "text_size": "small", "text_color_palette": "soft_white", "text": "Password" },
+            { "x": 25, "y": 180, "text_size": "small", "text_color_palette": "soft_white", "text": "Timezone" },
+            { "x": 25, "y": 200, "text_size": "small", "text_color_palette": "soft_white", "text": "License" },
             { "image_path": "assets/triangle.png","x": 3, "y": 100, "recolor_palette": "cyan" }
           ]
         },
@@ -72,12 +72,12 @@
           "unselectable": true,
           "layers": [
             { "image_path": "assets/pager-16bit.png", "x": 10, "y": 10 },
-            { "x": 25, "y": 100, "text_size": "small", "text_color_palette": "gray", "text": "Welcome" },
+            { "x": 25, "y": 100, "text_size": "small", "text_color_palette": "soft_white", "text": "Welcome" },
             { "x": 25, "y": 120, "text_size": "small", "text_color_palette": "cyan", "text": "Notices" },
-            { "x": 25, "y": 140, "text_size": "small", "text_color_palette": "gray", "text": "PIN Code" },
-            { "x": 25, "y": 160, "text_size": "small", "text_color_palette": "gray", "text": "Password" },
-            { "x": 25, "y": 180, "text_size": "small", "text_color_palette": "gray", "text": "Timezone" },
-            { "x": 25, "y": 200, "text_size": "small", "text_color_palette": "gray", "text": "License" },
+            { "x": 25, "y": 140, "text_size": "small", "text_color_palette": "soft_white", "text": "PIN Code" },
+            { "x": 25, "y": 160, "text_size": "small", "text_color_palette": "soft_white", "text": "Password" },
+            { "x": 25, "y": 180, "text_size": "small", "text_color_palette": "soft_white", "text": "Timezone" },
+            { "x": 25, "y": 200, "text_size": "small", "text_color_palette": "soft_white", "text": "License" },
             { "image_path": "assets/triangle.png","x": 3, "y": 120, "recolor_palette": "cyan" }
           ]
         },
@@ -114,12 +114,12 @@
           "unselectable": true,
           "layers": [
             { "image_path": "assets/pager-16bit.png", "x": 10, "y": 10 },
-            { "x": 25, "y": 100, "text_size": "small", "text_color_palette": "gray", "text": "Welcome" },
+            { "x": 25, "y": 100, "text_size": "small", "text_color_palette": "soft_white", "text": "Welcome" },
             { "x": 25, "y": 120, "text_size": "small", "text_color_palette": "cyan", "text": "Notices" },
-            { "x": 25, "y": 140, "text_size": "small", "text_color_palette": "gray", "text": "PIN Code" },
-            { "x": 25, "y": 160, "text_size": "small", "text_color_palette": "gray", "text": "Password" },
-            { "x": 25, "y": 180, "text_size": "small", "text_color_palette": "gray", "text": "Timezone" },
-            { "x": 25, "y": 200, "text_size": "small", "text_color_palette": "gray", "text": "License" },
+            { "x": 25, "y": 140, "text_size": "small", "text_color_palette": "soft_white", "text": "PIN Code" },
+            { "x": 25, "y": 160, "text_size": "small", "text_color_palette": "soft_white", "text": "Password" },
+            { "x": 25, "y": 180, "text_size": "small", "text_color_palette": "soft_white", "text": "Timezone" },
+            { "x": 25, "y": 200, "text_size": "small", "text_color_palette": "soft_white", "text": "License" },
             { "image_path": "assets/triangle.png","x": 3, "y": 120, "recolor_palette": "cyan" }
           ]
         },
@@ -156,12 +156,12 @@
           "unselectable": true,
           "layers": [
             { "image_path": "assets/pager-16bit.png", "x": 10, "y": 10 },
-            { "x": 25, "y": 100, "text_size": "small", "text_color_palette": "gray", "text": "Welcome" },
+            { "x": 25, "y": 100, "text_size": "small", "text_color_palette": "soft_white", "text": "Welcome" },
             { "x": 25, "y": 120, "text_size": "small", "text_color_palette": "cyan", "text": "Notices" },
-            { "x": 25, "y": 140, "text_size": "small", "text_color_palette": "gray", "text": "PIN Code" },
-            { "x": 25, "y": 160, "text_size": "small", "text_color_palette": "gray", "text": "Password" },
-            { "x": 25, "y": 180, "text_size": "small", "text_color_palette": "gray", "text": "Timezone" },
-            { "x": 25, "y": 200, "text_size": "small", "text_color_palette": "gray", "text": "License" },
+            { "x": 25, "y": 140, "text_size": "small", "text_color_palette": "soft_white", "text": "PIN Code" },
+            { "x": 25, "y": 160, "text_size": "small", "text_color_palette": "soft_white", "text": "Password" },
+            { "x": 25, "y": 180, "text_size": "small", "text_color_palette": "soft_white", "text": "Timezone" },
+            { "x": 25, "y": 200, "text_size": "small", "text_color_palette": "soft_white", "text": "License" },
             { "image_path": "assets/triangle.png","x": 3, "y": 120, "recolor_palette": "cyan" }
           ]
         },
@@ -200,12 +200,12 @@
           "unselectable": true,
           "layers": [
             { "image_path": "assets/pager-16bit.png", "x": 10, "y": 10 },
-            { "x": 25, "y": 100, "text_size": "small", "text_color_palette": "gray", "text": "Welcome" },
-            { "x": 25, "y": 120, "text_size": "small", "text_color_palette": "gray", "text": "Notices" },
+            { "x": 25, "y": 100, "text_size": "small", "text_color_palette": "soft_white", "text": "Welcome" },
+            { "x": 25, "y": 120, "text_size": "small", "text_color_palette": "soft_white", "text": "Notices" },
             { "x": 25, "y": 140, "text_size": "small", "text_color_palette": "cyan", "text": "PIN Code" },
-            { "x": 25, "y": 160, "text_size": "small", "text_color_palette": "gray", "text": "Password" },
-            { "x": 25, "y": 180, "text_size": "small", "text_color_palette": "gray", "text": "Timezone" },
-            { "x": 25, "y": 200, "text_size": "small", "text_color_palette": "gray", "text": "License" },
+            { "x": 25, "y": 160, "text_size": "small", "text_color_palette": "soft_white", "text": "Password" },
+            { "x": 25, "y": 180, "text_size": "small", "text_color_palette": "soft_white", "text": "Timezone" },
+            { "x": 25, "y": 200, "text_size": "small", "text_color_palette": "soft_white", "text": "License" },
             { "image_path": "assets/triangle.png","x": 3, "y": 140, "recolor_palette": "cyan" }
           ]
         },
@@ -255,12 +255,12 @@
           "unselectable": true,
           "layers": [
             { "image_path": "assets/pager-16bit.png", "x": 10, "y": 10 },
-            { "x": 25, "y": 100, "text_size": "small", "text_color_palette": "gray", "text": "Welcome" },
-            { "x": 25, "y": 120, "text_size": "small", "text_color_palette": "gray", "text": "Notices" },
-            { "x": 25, "y": 140, "text_size": "small", "text_color_palette": "gray", "text": "PIN Code" },
+            { "x": 25, "y": 100, "text_size": "small", "text_color_palette": "soft_white", "text": "Welcome" },
+            { "x": 25, "y": 120, "text_size": "small", "text_color_palette": "soft_white", "text": "Notices" },
+            { "x": 25, "y": 140, "text_size": "small", "text_color_palette": "soft_white", "text": "PIN Code" },
             { "x": 25, "y": 160, "text_size": "small", "text_color_palette": "cyan", "text": "Password" },
-            { "x": 25, "y": 180, "text_size": "small", "text_color_palette": "gray", "text": "Timezone" },
-            { "x": 25, "y": 200, "text_size": "small", "text_color_palette": "gray", "text": "License" },
+            { "x": 25, "y": 180, "text_size": "small", "text_color_palette": "soft_white", "text": "Timezone" },
+            { "x": 25, "y": 200, "text_size": "small", "text_color_palette": "soft_white", "text": "License" },
             { "image_path": "assets/triangle.png","x": 3, "y": 160, "recolor_palette": "cyan" }
           ]
         },
@@ -310,12 +310,12 @@
           "unselectable": true,
           "layers": [
             { "image_path": "assets/pager-16bit.png", "x": 10, "y": 10 },
-            { "x": 25, "y": 100, "text_size": "small", "text_color_palette": "gray", "text": "Welcome" },
-            { "x": 25, "y": 120, "text_size": "small", "text_color_palette": "gray", "text": "Notices" },
-            { "x": 25, "y": 140, "text_size": "small", "text_color_palette": "gray", "text": "PIN Code" },
-            { "x": 25, "y": 160, "text_size": "small", "text_color_palette": "gray", "text": "Password" },
+            { "x": 25, "y": 100, "text_size": "small", "text_color_palette": "soft_white", "text": "Welcome" },
+            { "x": 25, "y": 120, "text_size": "small", "text_color_palette": "soft_white", "text": "Notices" },
+            { "x": 25, "y": 140, "text_size": "small", "text_color_palette": "soft_white", "text": "PIN Code" },
+            { "x": 25, "y": 160, "text_size": "small", "text_color_palette": "soft_white", "text": "Password" },
             { "x": 25, "y": 180, "text_size": "small", "text_color_palette": "cyan", "text": "Timezone" },
-            { "x": 25, "y": 200, "text_size": "small", "text_color_palette": "gray", "text": "License" },
+            { "x": 25, "y": 200, "text_size": "small", "text_color_palette": "soft_white", "text": "License" },
             { "image_path": "assets/triangle.png","x": 3, "y": 180, "recolor_palette": "cyan" }
           ]
         },
@@ -369,11 +369,11 @@
             { "x": 142, "y": 10, "text": "License", "text_color_palette": "cyan", "text_size": "large" },
             { "x": 117, "y":120, "text": "This pentest tool is intended for \nauthorized auditing & security analysis \nonly where permitted. Subject to local\nand international laws where applicable.\nUsers solely responsible for compliance.\n\nHak5 LLC claims no responsibility for\nunauthorized or unlawful use.", 
               "text_color_palette": "disabled_light_gray", "text_size": "small", "max_chars": 42, "wrap_text": true, "max_lines": 10 },
-            { "x": 25, "y": 100, "text_size": "small", "text_color_palette": "gray", "text": "Welcome" },
-            { "x": 25, "y": 120, "text_size": "small", "text_color_palette": "gray", "text": "Notices" },
-            { "x": 25, "y": 140, "text_size": "small", "text_color_palette": "gray", "text": "PIN Code" },
-            { "x": 25, "y": 160, "text_size": "small", "text_color_palette": "gray", "text": "Password" },
-            { "x": 25, "y": 180, "text_size": "small", "text_color_palette": "gray", "text": "Timezone" },
+            { "x": 25, "y": 100, "text_size": "small", "text_color_palette": "soft_white", "text": "Welcome" },
+            { "x": 25, "y": 120, "text_size": "small", "text_color_palette": "soft_white", "text": "Notices" },
+            { "x": 25, "y": 140, "text_size": "small", "text_color_palette": "soft_white", "text": "PIN Code" },
+            { "x": 25, "y": 160, "text_size": "small", "text_color_palette": "soft_white", "text": "Password" },
+            { "x": 25, "y": 180, "text_size": "small", "text_color_palette": "soft_white", "text": "Timezone" },
             { "x": 25, "y": 200, "text_size": "small", "text_color_palette": "cyan", "text": "License" },
             { "image_path": "assets/triangle.png","x": 3, "y": 200, "recolor_palette": "cyan" }
           ]

@@ -58,20 +58,20 @@
             "layers": [
               { "x": -38, "y": 0,  "variable_name": "$_RECON_RESULT_RSSI", "use_template": "selected_signal" },
               {                   "variable_name": "$_RECON_RESULT_OUI",            "string_template": { "text_size": "medium", "text_color_palette": "blue", "max_chars": 32, "wrap_text": false, "max_lines": 1 }},
-              { "x": 10,  "y":21, "variable_name": "$_RECON_RESULT_MAC_ADDRESS",           "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 178, "y":21, "variable_name": "$_RECON_RESULT_RSSI",            "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 220, "y":21, "variable_name": "$_RECON_RESULT_FREQ",            "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 268, "y":21, "variable_name": "$_RECON_SELECTED_AP_CHANNEL",         "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 310, "y":21, "variable_name": "$_RECON_RESULT_PACKETS",    "string_template": { "text_size": "small",  "text_color_palette": "gray" }}
+              { "x": 10,  "y":21, "variable_name": "$_RECON_RESULT_MAC_ADDRESS",           "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 178, "y":21, "variable_name": "$_RECON_RESULT_RSSI",            "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 220, "y":21, "variable_name": "$_RECON_RESULT_FREQ",            "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 268, "y":21, "variable_name": "$_RECON_SELECTED_AP_CHANNEL",         "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 310, "y":21, "variable_name": "$_RECON_RESULT_PACKETS",    "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }}
             ],
             "selected_layers": [
               { "x": -38, "y": 0,  "variable_name": "$_RECON_RESULT_RSSI", "use_template": "selected_signal" },
               {                   "variable_name": "$_RECON_RESULT_OUI",            "string_template": { "text_size": "medium", "text_color_palette": "yellow", "max_chars": 32, "wrap_text": false, "max_lines": 1 }},
-              { "x": 10,  "y":21, "variable_name": "$_RECON_RESULT_MAC_ADDRESS",           "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 178, "y":21, "variable_name": "$_RECON_RESULT_RSSI",            "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 220, "y":21, "variable_name": "$_RECON_RESULT_FREQ",            "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 268, "y":21, "variable_name": "$_RECON_SELECTED_AP_CHANNEL",         "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 310, "y":21, "variable_name": "$_RECON_RESULT_PACKETS",    "string_template": { "text_size": "small",  "text_color_palette": "gray" }}
+              { "x": 10,  "y":21, "variable_name": "$_RECON_RESULT_MAC_ADDRESS",           "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 178, "y":21, "variable_name": "$_RECON_RESULT_RSSI",            "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 220, "y":21, "variable_name": "$_RECON_RESULT_FREQ",            "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 268, "y":21, "variable_name": "$_RECON_SELECTED_AP_CHANNEL",         "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 310, "y":21, "variable_name": "$_RECON_RESULT_PACKETS",    "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }}
             ],
             "target": "recon_selected_ap_client_menu"
           },
@@ -79,20 +79,20 @@
             "layers": [
               { "x": -38, "y": 0,  "variable_name": "$_RECON_RESULT_RSSI", "use_template": "selected_signal" },
               {                   "variable_name": "$_RECON_RESULT_OUI",            "string_template": { "text_size": "medium", "text_color_palette": "blue", "max_chars": 32, "wrap_text": false, "max_lines": 1 }},
-              { "x": 10,  "y":21, "variable_name": "$_RECON_RESULT_MAC_ADDRESS",           "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 178, "y":21, "variable_name": "$_RECON_RESULT_RSSI",            "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 220, "y":21, "variable_name": "$_RECON_RESULT_FREQ",            "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 268, "y":21, "variable_name": "$_RECON_SELECTED_AP_CHANNEL",         "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 310, "y":21, "variable_name": "$_RECON_RESULT_PACKETS",    "string_template": { "text_size": "small",  "text_color_palette": "gray" }}
+              { "x": 10,  "y":21, "variable_name": "$_RECON_RESULT_MAC_ADDRESS",           "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 178, "y":21, "variable_name": "$_RECON_RESULT_RSSI",            "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 220, "y":21, "variable_name": "$_RECON_RESULT_FREQ",            "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 268, "y":21, "variable_name": "$_RECON_SELECTED_AP_CHANNEL",         "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 310, "y":21, "variable_name": "$_RECON_RESULT_PACKETS",    "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }}
             ],
             "selected_layers": [
               { "x": -38, "y": 0,  "variable_name": "$_RECON_RESULT_RSSI", "use_template": "selected_signal" },
               {                   "variable_name": "$_RECON_RESULT_OUI",            "string_template": { "text_size": "medium", "text_color_palette": "yellow", "max_chars": 32, "wrap_text": false, "max_lines": 1 }},
-              { "x": 10,  "y":21, "variable_name": "$_RECON_RESULT_MAC_ADDRESS",           "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 178, "y":21, "variable_name": "$_RECON_RESULT_RSSI",            "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 220, "y":21, "variable_name": "$_RECON_RESULT_FREQ",            "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 268, "y":21, "variable_name": "$_RECON_SELECTED_AP_CHANNEL",         "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 310, "y":21, "variable_name": "$_RECON_RESULT_PACKETS",    "string_template": { "text_size": "small",  "text_color_palette": "gray" }}
+              { "x": 10,  "y":21, "variable_name": "$_RECON_RESULT_MAC_ADDRESS",           "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 178, "y":21, "variable_name": "$_RECON_RESULT_RSSI",            "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 220, "y":21, "variable_name": "$_RECON_RESULT_FREQ",            "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 268, "y":21, "variable_name": "$_RECON_SELECTED_AP_CHANNEL",         "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 310, "y":21, "variable_name": "$_RECON_RESULT_PACKETS",    "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }}
             ],
             "target": "recon_selected_ap_client_menu"
           },
@@ -100,20 +100,20 @@
             "layers": [
               { "x": -38, "y": 0,  "variable_name": "$_RECON_RESULT_RSSI", "use_template": "selected_signal" },
               {                   "variable_name": "$_RECON_RESULT_OUI",            "string_template": { "text_size": "medium", "text_color_palette": "blue", "max_chars": 32, "wrap_text": false, "max_lines": 1 }},
-              { "x": 10,  "y":21, "variable_name": "$_RECON_RESULT_MAC_ADDRESS",           "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 178, "y":21, "variable_name": "$_RECON_RESULT_RSSI",            "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 220, "y":21, "variable_name": "$_RECON_RESULT_FREQ",            "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 268, "y":21, "variable_name": "$_RECON_SELECTED_AP_CHANNEL",         "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 310, "y":21, "variable_name": "$_RECON_RESULT_PACKETS",    "string_template": { "text_size": "small",  "text_color_palette": "gray" }}
+              { "x": 10,  "y":21, "variable_name": "$_RECON_RESULT_MAC_ADDRESS",           "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 178, "y":21, "variable_name": "$_RECON_RESULT_RSSI",            "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 220, "y":21, "variable_name": "$_RECON_RESULT_FREQ",            "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 268, "y":21, "variable_name": "$_RECON_SELECTED_AP_CHANNEL",         "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 310, "y":21, "variable_name": "$_RECON_RESULT_PACKETS",    "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }}
             ],
             "selected_layers": [
               { "x": -38, "y": 0,  "variable_name": "$_RECON_RESULT_RSSI", "use_template": "selected_signal" },
               {                   "variable_name": "$_RECON_RESULT_OUI",            "string_template": { "text_size": "medium", "text_color_palette": "yellow", "max_chars": 32, "wrap_text": false, "max_lines": 1 }},
-              { "x": 10,  "y":21, "variable_name": "$_RECON_RESULT_MAC_ADDRESS",           "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 178, "y":21, "variable_name": "$_RECON_RESULT_RSSI",            "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 220, "y":21, "variable_name": "$_RECON_RESULT_FREQ",            "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 268, "y":21, "variable_name": "$_RECON_SELECTED_AP_CHANNEL",         "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 310, "y":21, "variable_name": "$_RECON_RESULT_PACKETS",    "string_template": { "text_size": "small",  "text_color_palette": "gray" }}
+              { "x": 10,  "y":21, "variable_name": "$_RECON_RESULT_MAC_ADDRESS",           "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 178, "y":21, "variable_name": "$_RECON_RESULT_RSSI",            "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 220, "y":21, "variable_name": "$_RECON_RESULT_FREQ",            "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 268, "y":21, "variable_name": "$_RECON_SELECTED_AP_CHANNEL",         "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 310, "y":21, "variable_name": "$_RECON_RESULT_PACKETS",    "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }}
             ],
             "target": "recon_selected_ap_client_menu"
           },
@@ -121,20 +121,20 @@
             "layers": [
               { "x": -38, "y": 0,  "variable_name": "$_RECON_RESULT_RSSI", "use_template": "selected_signal" },
               {                   "variable_name": "$_RECON_RESULT_OUI",            "string_template": { "text_size": "medium", "text_color_palette": "blue", "max_chars": 32, "wrap_text": false, "max_lines": 1 }},
-              { "x": 10,  "y":21, "variable_name": "$_RECON_RESULT_MAC_ADDRESS",           "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 178, "y":21, "variable_name": "$_RECON_RESULT_RSSI",            "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 220, "y":21, "variable_name": "$_RECON_RESULT_FREQ",            "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 268, "y":21, "variable_name": "$_RECON_SELECTED_AP_CHANNEL",         "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 310, "y":21, "variable_name": "$_RECON_RESULT_PACKETS",    "string_template": { "text_size": "small",  "text_color_palette": "gray" }}
+              { "x": 10,  "y":21, "variable_name": "$_RECON_RESULT_MAC_ADDRESS",           "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 178, "y":21, "variable_name": "$_RECON_RESULT_RSSI",            "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 220, "y":21, "variable_name": "$_RECON_RESULT_FREQ",            "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 268, "y":21, "variable_name": "$_RECON_SELECTED_AP_CHANNEL",         "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 310, "y":21, "variable_name": "$_RECON_RESULT_PACKETS",    "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }}
             ],
             "selected_layers": [
               { "x": -38, "y": 0,  "variable_name": "$_RECON_RESULT_RSSI", "use_template": "selected_signal" },
               {                   "variable_name": "$_RECON_RESULT_OUI",            "string_template": { "text_size": "medium", "text_color_palette": "yellow", "max_chars": 32, "wrap_text": false, "max_lines": 1 }},
-              { "x": 10,  "y":21, "variable_name": "$_RECON_RESULT_MAC_ADDRESS",           "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 178, "y":21, "variable_name": "$_RECON_RESULT_RSSI",            "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 220, "y":21, "variable_name": "$_RECON_RESULT_FREQ",            "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 268, "y":21, "variable_name": "$_RECON_SELECTED_AP_CHANNEL",         "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 310, "y":21, "variable_name": "$_RECON_RESULT_PACKETS",    "string_template": { "text_size": "small",  "text_color_palette": "gray" }}
+              { "x": 10,  "y":21, "variable_name": "$_RECON_RESULT_MAC_ADDRESS",           "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 178, "y":21, "variable_name": "$_RECON_RESULT_RSSI",            "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 220, "y":21, "variable_name": "$_RECON_RESULT_FREQ",            "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 268, "y":21, "variable_name": "$_RECON_SELECTED_AP_CHANNEL",         "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 310, "y":21, "variable_name": "$_RECON_RESULT_PACKETS",    "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }}
             ],
             "target": "recon_selected_ap_client_menu"
           },
@@ -142,20 +142,20 @@
             "layers": [
               { "x": -38, "y": 0,  "variable_name": "$_RECON_RESULT_RSSI", "use_template": "selected_signal" },
               {                   "variable_name": "$_RECON_RESULT_OUI",            "string_template": { "text_size": "medium", "text_color_palette": "blue", "max_chars": 32, "wrap_text": false, "max_lines": 1 }},
-              { "x": 10,  "y":21, "variable_name": "$_RECON_RESULT_MAC_ADDRESS",           "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 178, "y":21, "variable_name": "$_RECON_RESULT_RSSI",            "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 220, "y":21, "variable_name": "$_RECON_RESULT_FREQ",            "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 268, "y":21, "variable_name": "$_RECON_SELECTED_AP_CHANNEL",         "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 310, "y":21, "variable_name": "$_RECON_RESULT_PACKETS",    "string_template": { "text_size": "small",  "text_color_palette": "gray" }}
+              { "x": 10,  "y":21, "variable_name": "$_RECON_RESULT_MAC_ADDRESS",           "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 178, "y":21, "variable_name": "$_RECON_RESULT_RSSI",            "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 220, "y":21, "variable_name": "$_RECON_RESULT_FREQ",            "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 268, "y":21, "variable_name": "$_RECON_SELECTED_AP_CHANNEL",         "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 310, "y":21, "variable_name": "$_RECON_RESULT_PACKETS",    "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }}
             ],
             "selected_layers": [
               { "x": -38, "y": 0,  "variable_name": "$_RECON_RESULT_RSSI", "use_template": "selected_signal" },
               {                   "variable_name": "$_RECON_RESULT_OUI",            "string_template": { "text_size": "medium", "text_color_palette": "yellow", "max_chars": 32, "wrap_text": false, "max_lines": 1 }},
-              { "x": 10,  "y":21, "variable_name": "$_RECON_RESULT_MAC_ADDRESS",           "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 178, "y":21, "variable_name": "$_RECON_RESULT_RSSI",            "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 220, "y":21, "variable_name": "$_RECON_RESULT_FREQ",            "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 268, "y":21, "variable_name": "$_RECON_SELECTED_AP_CHANNEL",         "string_template": { "text_size": "small",  "text_color_palette": "gray" }},
-              { "x": 310, "y":21, "variable_name": "$_RECON_RESULT_PACKETS",    "string_template": { "text_size": "small",  "text_color_palette": "gray" }}
+              { "x": 10,  "y":21, "variable_name": "$_RECON_RESULT_MAC_ADDRESS",           "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 178, "y":21, "variable_name": "$_RECON_RESULT_RSSI",            "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 220, "y":21, "variable_name": "$_RECON_RESULT_FREQ",            "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 268, "y":21, "variable_name": "$_RECON_SELECTED_AP_CHANNEL",         "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }},
+              { "x": 310, "y":21, "variable_name": "$_RECON_RESULT_PACKETS",    "string_template": { "text_size": "small",  "text_color_palette": "soft_white" }}
             ],
             "target": "recon_selected_ap_client_menu"
           }

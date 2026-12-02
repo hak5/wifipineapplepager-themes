@@ -15,11 +15,11 @@
     "layers": [
       { "image_path": "assets/settings_bg.png", "x": 0, "y": 0 },
       { "image_path": "assets/divright.png", "x": 140, "y": 50 },
-      { "text": "Clock", "x": 10, "y": 50,  "text_color_palette": "gray" },
-      { "text": "GPS",       "x": 10, "y": 85,  "text_color_palette": "gray" },
+      { "text": "Clock", "x": 10, "y": 50,  "text_color_palette": "soft_white" },
+      { "text": "GPS",       "x": 10, "y": 85,  "text_color_palette": "soft_white" },
       { "text": "Updates",   "x": 10, "y": 120, "text_color_palette": "yellow" },
-      { "text": "Help",      "x": 10, "y": 155, "text_color_palette": "gray" },
-      { "text": "About",     "x": 10, "y": 190, "text_color_palette": "gray" }
+      { "text": "Help",      "x": 10, "y": 155, "text_color_palette": "soft_white" },
+      { "text": "About",     "x": 10, "y": 190, "text_color_palette": "soft_white" }
     ]
   },
   "pages": [
