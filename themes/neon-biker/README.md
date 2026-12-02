@@ -66,15 +66,6 @@ scp -r neon-biker root@172.16.52.1:/root/themes/
 
 Themes in `/root/` survive a firmware upgrade.
 
-## Known issues
-
-- The splash screen before the theme loads cannot be changed. The firmware
-  loads its own from a read-only partition, so the stock animation shows for
-  about a second on every boot.
-- Some of the newer 2.1.0 submenus are not reachable yet, including Bluetooth
-  Settings, GPS Advanced Settings, WiGLE Mode and Live Channel View.
-- The buttons-locked screen is still hard to read.
-
 ## Roadmap
 
 - [ ] Pick up the remaining 2.1.0 submenus
