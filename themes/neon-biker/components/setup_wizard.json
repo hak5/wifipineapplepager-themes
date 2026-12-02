@@ -22,23 +22,23 @@
           "unselectable": true,
           "layers": [
             { "image_path": "assets/pager-16bit.png", "x": 10, "y": 10 },
-            { "x": 25, "y": 100, "text_size": "small", "text_color_palette": "green", "text": "Welcome" },
+            { "x": 25, "y": 100, "text_size": "small", "text_color_palette": "cyan", "text": "Welcome" },
             { "x": 25, "y": 120, "text_size": "small", "text_color_palette": "gray", "text": "Notices" },
             { "x": 25, "y": 140, "text_size": "small", "text_color_palette": "gray", "text": "PIN Code" },
             { "x": 25, "y": 160, "text_size": "small", "text_color_palette": "gray", "text": "Password" },
             { "x": 25, "y": 180, "text_size": "small", "text_color_palette": "gray", "text": "Timezone" },
             { "x": 25, "y": 200, "text_size": "small", "text_color_palette": "gray", "text": "License" },
-            { "image_path": "assets/triangle.png","x": 3, "y": 100, "recolor_palette": "green" }
+            { "image_path": "assets/triangle.png","x": 3, "y": 100, "recolor_palette": "cyan" }
           ]
         },
         {
           "id": "setup0",
           "selected_layers": [
-            { "image_path": "assets/flame.png", "recolor_palette": "green", "x": 119, "y": 17},
+            { "image_path": "assets/flame.png", "recolor_palette": "cyan", "x": 119, "y": 17},
             {
               "x":142, "y":10,
               "text": "WELCOME, HACKER",
-              "text_color_palette": "green",
+              "text_color_palette": "cyan",
               "text_size": "large",
               "max_chars": 42,
               "wrap_text": true,
@@ -55,7 +55,7 @@
             {
               "x":117, "y":185,
               "text": "Press down to continue.",
-              "text_color_palette": "green",
+              "text_color_palette": "cyan",
               "max_chars": 42,
               "wrap_text": true,
               "max_lines": 10
@@ -73,22 +73,22 @@
           "layers": [
             { "image_path": "assets/pager-16bit.png", "x": 10, "y": 10 },
             { "x": 25, "y": 100, "text_size": "small", "text_color_palette": "gray", "text": "Welcome" },
-            { "x": 25, "y": 120, "text_size": "small", "text_color_palette": "green", "text": "Notices" },
+            { "x": 25, "y": 120, "text_size": "small", "text_color_palette": "cyan", "text": "Notices" },
             { "x": 25, "y": 140, "text_size": "small", "text_color_palette": "gray", "text": "PIN Code" },
             { "x": 25, "y": 160, "text_size": "small", "text_color_palette": "gray", "text": "Password" },
             { "x": 25, "y": 180, "text_size": "small", "text_color_palette": "gray", "text": "Timezone" },
             { "x": 25, "y": 200, "text_size": "small", "text_color_palette": "gray", "text": "License" },
-            { "image_path": "assets/triangle.png","x": 3, "y": 120, "recolor_palette": "green" }
+            { "image_path": "assets/triangle.png","x": 3, "y": 120, "recolor_palette": "cyan" }
           ]
         },
         {
           "id": "setup1",
           "selected_layers": [
-            { "image_path": "assets/warning.png", "recolor_palette": "green", "x": 112, "y": 13},
+            { "image_path": "assets/warning.png", "recolor_palette": "yellow", "x": 112, "y": 13},
             {
               "x":142, "y":10,
               "text": "NOTICE: Firmware",
-              "text_color_palette": "green",
+              "text_color_palette": "cyan",
               "text_size": "large",
               "max_chars": 42,
               "wrap_text": true,
@@ -115,22 +115,22 @@
           "layers": [
             { "image_path": "assets/pager-16bit.png", "x": 10, "y": 10 },
             { "x": 25, "y": 100, "text_size": "small", "text_color_palette": "gray", "text": "Welcome" },
-            { "x": 25, "y": 120, "text_size": "small", "text_color_palette": "green", "text": "Notices" },
+            { "x": 25, "y": 120, "text_size": "small", "text_color_palette": "cyan", "text": "Notices" },
             { "x": 25, "y": 140, "text_size": "small", "text_color_palette": "gray", "text": "PIN Code" },
             { "x": 25, "y": 160, "text_size": "small", "text_color_palette": "gray", "text": "Password" },
             { "x": 25, "y": 180, "text_size": "small", "text_color_palette": "gray", "text": "Timezone" },
             { "x": 25, "y": 200, "text_size": "small", "text_color_palette": "gray", "text": "License" },
-            { "image_path": "assets/triangle.png","x": 3, "y": 120, "recolor_palette": "green" }
+            { "image_path": "assets/triangle.png","x": 3, "y": 120, "recolor_palette": "cyan" }
           ]
         },
         {
           "id": "setup2",
           "selected_layers": [
-            { "image_path": "assets/warning.png", "recolor_palette": "green", "x": 112, "y": 13},
+            { "image_path": "assets/warning.png", "recolor_palette": "yellow", "x": 112, "y": 13},
             {
               "x":142, "y":10,
               "text": "NOTICE: Thermals",
-              "text_color_palette": "green",
+              "text_color_palette": "cyan",
               "text_size": "large",
               "max_chars": 42,
               "wrap_text": true,
@@ -157,22 +157,22 @@
           "layers": [
             { "image_path": "assets/pager-16bit.png", "x": 10, "y": 10 },
             { "x": 25, "y": 100, "text_size": "small", "text_color_palette": "gray", "text": "Welcome" },
-            { "x": 25, "y": 120, "text_size": "small", "text_color_palette": "green", "text": "Notices" },
+            { "x": 25, "y": 120, "text_size": "small", "text_color_palette": "cyan", "text": "Notices" },
             { "x": 25, "y": 140, "text_size": "small", "text_color_palette": "gray", "text": "PIN Code" },
             { "x": 25, "y": 160, "text_size": "small", "text_color_palette": "gray", "text": "Password" },
             { "x": 25, "y": 180, "text_size": "small", "text_color_palette": "gray", "text": "Timezone" },
             { "x": 25, "y": 200, "text_size": "small", "text_color_palette": "gray", "text": "License" },
-            { "image_path": "assets/triangle.png","x": 3, "y": 120, "recolor_palette": "green" }
+            { "image_path": "assets/triangle.png","x": 3, "y": 120, "recolor_palette": "cyan" }
           ]
         },
         {
           "id": "setup3",
           "selected_layers": [
-            { "image_path": "assets/warning.png", "recolor_palette": "green", "x": 112, "y": 13},
+            { "image_path": "assets/warning.png", "recolor_palette": "yellow", "x": 112, "y": 13},
             {
               "x":142, "y":10,
               "text": "NOTICE: Charging",
-              "text_color_palette": "green",
+              "text_color_palette": "cyan",
               "text_size": "large",
               "max_chars": 42,
               "wrap_text": true,
@@ -202,21 +202,21 @@
             { "image_path": "assets/pager-16bit.png", "x": 10, "y": 10 },
             { "x": 25, "y": 100, "text_size": "small", "text_color_palette": "gray", "text": "Welcome" },
             { "x": 25, "y": 120, "text_size": "small", "text_color_palette": "gray", "text": "Notices" },
-            { "x": 25, "y": 140, "text_size": "small", "text_color_palette": "green", "text": "PIN Code" },
+            { "x": 25, "y": 140, "text_size": "small", "text_color_palette": "cyan", "text": "PIN Code" },
             { "x": 25, "y": 160, "text_size": "small", "text_color_palette": "gray", "text": "Password" },
             { "x": 25, "y": 180, "text_size": "small", "text_color_palette": "gray", "text": "Timezone" },
             { "x": 25, "y": 200, "text_size": "small", "text_color_palette": "gray", "text": "License" },
-            { "image_path": "assets/triangle.png","x": 3, "y": 140, "recolor_palette": "green" }
+            { "image_path": "assets/triangle.png","x": 3, "y": 140, "recolor_palette": "cyan" }
           ]
         },
         {
           "id": "setup4",
           "selected_layers": [
-            { "image_path": "assets/dashboard/settings.png", "recolor_palette": "green", "x": 117, "y": 10},
+            { "image_path": "assets/dashboard/settings.png", "recolor_palette": "cyan", "x": 117, "y": 10},
             {
               "x":160, "y":10,
               "text": "PIN CODE",
-              "text_color_palette": "green",
+              "text_color_palette": "cyan",
               "text_size": "large",
               "max_chars": 42,
               "wrap_text": true,
@@ -230,8 +230,8 @@
               "wrap_text": true,
               "max_lines": 10
             },
-            { "image_path": "assets/keyboard.png", "recolor_palette": "green", "x": 182, "y": 136},
-            { "text": "Set PIN Code", "x": 225, "y": 136, "text_color_palette": "green"},
+            { "image_path": "assets/keyboard.png", "recolor_palette": "cyan", "x": 182, "y": 136},
+            { "text": "Set PIN Code", "x": 225, "y": 136, "text_color_palette": "cyan"},
             {
               "x":117, "y":185,
               "text": "Press the green 'A' button to set a PIN,\nor press down to skip this for now.", 
@@ -258,20 +258,20 @@
             { "x": 25, "y": 100, "text_size": "small", "text_color_palette": "gray", "text": "Welcome" },
             { "x": 25, "y": 120, "text_size": "small", "text_color_palette": "gray", "text": "Notices" },
             { "x": 25, "y": 140, "text_size": "small", "text_color_palette": "gray", "text": "PIN Code" },
-            { "x": 25, "y": 160, "text_size": "small", "text_color_palette": "green", "text": "Password" },
+            { "x": 25, "y": 160, "text_size": "small", "text_color_palette": "cyan", "text": "Password" },
             { "x": 25, "y": 180, "text_size": "small", "text_color_palette": "gray", "text": "Timezone" },
             { "x": 25, "y": 200, "text_size": "small", "text_color_palette": "gray", "text": "License" },
-            { "image_path": "assets/triangle.png","x": 3, "y": 160, "recolor_palette": "green" }
+            { "image_path": "assets/triangle.png","x": 3, "y": 160, "recolor_palette": "cyan" }
           ]
         },
         {
           "id": "root_password",
           "selected_layers": [
-            { "image_path": "assets/dashboard/settings.png", "recolor_palette": "green", "x": 117, "y": 10},
+            { "image_path": "assets/dashboard/settings.png", "recolor_palette": "cyan", "x": 117, "y": 10},
             {
               "x":160, "y":10,
               "text": "ROOT PASSWORD",
-              "text_color_palette": "green",
+              "text_color_palette": "cyan",
               "text_size": "large",
               "max_chars": 42,
               "wrap_text": true,
@@ -285,8 +285,8 @@
               "wrap_text": true,
               "max_lines": 10
             },
-            { "image_path": "assets/keyboard.png", "recolor_palette": "green", "x": 182, "y": 136},
-            { "text": "Set Password", "x": 225, "y": 136, "text_color_palette": "green"},
+            { "image_path": "assets/keyboard.png", "recolor_palette": "cyan", "x": 182, "y": 136},
+            { "text": "Set Password", "x": 225, "y": 136, "text_color_palette": "cyan"},
             {
               "x":117, "y":185,
               "text": "Press the green 'A' button to set the\npassword, then press down to continue.", 
@@ -314,19 +314,19 @@
             { "x": 25, "y": 120, "text_size": "small", "text_color_palette": "gray", "text": "Notices" },
             { "x": 25, "y": 140, "text_size": "small", "text_color_palette": "gray", "text": "PIN Code" },
             { "x": 25, "y": 160, "text_size": "small", "text_color_palette": "gray", "text": "Password" },
-            { "x": 25, "y": 180, "text_size": "small", "text_color_palette": "green", "text": "Timezone" },
+            { "x": 25, "y": 180, "text_size": "small", "text_color_palette": "cyan", "text": "Timezone" },
             { "x": 25, "y": 200, "text_size": "small", "text_color_palette": "gray", "text": "License" },
-            { "image_path": "assets/triangle.png","x": 3, "y": 180, "recolor_palette": "green" }
+            { "image_path": "assets/triangle.png","x": 3, "y": 180, "recolor_palette": "cyan" }
           ]
         },
         {
           "id": "set_timezone",
           "selected_layers": [
-            { "image_path": "assets/dashboard/settings.png", "recolor_palette": "green", "x": 117, "y": 10},
+            { "image_path": "assets/dashboard/settings.png", "recolor_palette": "cyan", "x": 117, "y": 10},
             {
               "x":160, "y":10,
               "text": "SET TIMEZONE",
-              "text_color_palette": "green",
+              "text_color_palette": "cyan",
               "text_size": "large",
               "max_chars": 42,
               "wrap_text": true,
@@ -340,8 +340,8 @@
               "wrap_text": true,
               "max_lines": 10
             },
-            { "image_path": "assets/menu.png", "recolor_palette": "green", "x": 182, "y": 136},
-            { "text": "Set Timezone", "x": 225, "y": 136, "text_color_palette": "green"},
+            { "image_path": "assets/menu.png", "recolor_palette": "cyan", "x": 182, "y": 136},
+            { "text": "Set Timezone", "x": 225, "y": 136, "text_color_palette": "cyan"},
             {
               "x":117, "y":185,
               "text": "Press the green 'A' button to set the\ntimezone, then press down to continue.",
@@ -365,8 +365,8 @@
           "unselectable": true,
           "layers": [
             { "image_path": "assets/pager-16bit.png", "x": 10, "y": 10 },
-            { "x": 112, "y": 13, "image_path": "assets/warning.png", "recolor_palette": "green" },
-            { "x": 142, "y": 10, "text": "License", "text_color_palette": "green", "text_size": "large" },
+            { "x": 112, "y": 13, "image_path": "assets/warning.png", "recolor_palette": "yellow" },
+            { "x": 142, "y": 10, "text": "License", "text_color_palette": "cyan", "text_size": "large" },
             { "x": 117, "y":120, "text": "This pentest tool is intended for \nauthorized auditing & security analysis \nonly where permitted. Subject to local\nand international laws where applicable.\nUsers solely responsible for compliance.\n\nHak5 LLC claims no responsibility for\nunauthorized or unlawful use.", 
               "text_color_palette": "disabled_light_gray", "text_size": "small", "max_chars": 42, "wrap_text": true, "max_lines": 10 },
             { "x": 25, "y": 100, "text_size": "small", "text_color_palette": "gray", "text": "Welcome" },
@@ -374,8 +374,8 @@
             { "x": 25, "y": 140, "text_size": "small", "text_color_palette": "gray", "text": "PIN Code" },
             { "x": 25, "y": 160, "text_size": "small", "text_color_palette": "gray", "text": "Password" },
             { "x": 25, "y": 180, "text_size": "small", "text_color_palette": "gray", "text": "Timezone" },
-            { "x": 25, "y": 200, "text_size": "small", "text_color_palette": "green", "text": "License" },
-            { "image_path": "assets/triangle.png","x": 3, "y": 200, "recolor_palette": "green" }
+            { "x": 25, "y": 200, "text_size": "small", "text_color_palette": "cyan", "text": "License" },
+            { "image_path": "assets/triangle.png","x": 3, "y": 200, "recolor_palette": "cyan" }
           ]
         },
         {
@@ -412,7 +412,7 @@
           ],
           "selected_layers": [
             { "x": 155, "y": 160, "text": "Continue to Dashboard", "text_color_palette": "green", "text_size": "small" },
-            { "x": 135, "y": 159, "image_path": "assets/triangle.png", "recolor_palette": "green" }
+            { "x": 135, "y": 159, "image_path": "assets/triangle.png", "recolor_palette": "cyan" }
           ],
           "target": "exit_setup_wizard"
         },
@@ -422,8 +422,8 @@
             { "x": 210, "y": 175, "text": "Tutorial", "text_color_palette": "disabled_light_gray", "text_size": "small" }
           ],
           "selected_layers": [
-            { "x": 210, "y": 175, "text": "Tutorial", "text_color_palette": "green", "text_size": "small" },
-            { "x": 190, "y": 175, "image_path": "assets/triangle.png", "recolor_palette": "green" }
+            { "x": 210, "y": 175, "text": "Tutorial", "text_color_palette": "cyan", "text_size": "small" },
+            { "x": 190, "y": 175, "image_path": "assets/triangle.png", "recolor_palette": "cyan" }
           ],
           "target": "tutorial"
         }
