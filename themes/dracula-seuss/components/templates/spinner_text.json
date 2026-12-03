@@ -1,0 +1,14 @@
+{
+  "text_size": "small",
+  "text_color_palette": "soft_white",
+  "max_chars": 19,
+  "wrap_text": true,
+  "max_lines": 4,
+  "center_text_within": {
+    "draw_bounds": false,
+    "start_x": 181,
+    "end_x": 366,
+    "start_y": 98,
+    "end_y": 165
+  }
+}

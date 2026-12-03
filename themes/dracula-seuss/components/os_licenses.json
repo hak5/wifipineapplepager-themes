@@ -1,0 +1,104 @@
+{
+  "screen_name": "os_licenses",
+  "windowed_canvas": false,
+  "cache_canvases": false,
+  "button_map": {
+    "a": "select",
+    "b": "back",
+    "up": "previous",
+    "down": "next",
+    "left": "previous_page",
+    "right": "next_page"
+  },
+  "background": {
+    "background_color": {
+      "r": 27,
+      "g": 29,
+      "b": 40
+    }
+  },
+  "pages": [
+    {
+      "page_index": 0,
+      "menu_items": [
+        {
+          "id": "osl0",
+          "selected_layers": [
+            {
+              "x": 0,
+              "y": 0,
+              "text_color_palette": "green",
+              "text_size": "small",
+              "max_chars": 256,
+              "wrap_text": true,
+              "max_lines": 25,
+              "text": "Open Source Licenses"
+            },
+            {
+              "x": 415,
+              "y": 0,
+              "text_color_palette": "green",
+              "text_size": "small",
+              "max_chars": 256,
+              "wrap_text": true,
+              "max_lines": 25,
+              "text": "1 of 2"
+            },
+            {
+              "x": 0,
+              "y": 15,
+              "text_color_palette": "disabled_light_gray",
+              "text_size": "small",
+              "max_chars": 256,
+              "wrap_text": true,
+              "max_lines": 25,
+              "text": "gorillamux\nmsgpack.V5\nprotobuf\nfsnotify\nuuid\nmmap-go\npixfont\ncrypt\nsemver\ngopsutil\nnanoid\nxxh3.hash\npty\ngorillawebsocket\ngenetlink"
+            }
+          ],
+          "target": "dashboard"
+        }
+      ]
+    },
+    {
+      "page_index": 1,
+      "menu_items": [
+        {
+          "id": "osl1",
+          "selected_layers": [
+            {
+              "x": 0,
+              "y": 0,
+              "text_color_palette": "green",
+              "text_size": "small",
+              "max_chars": 256,
+              "wrap_text": true,
+              "max_lines": 25,
+              "text": "Open Source Licenses"
+            },
+            {
+              "x": 415,
+              "y": 0,
+              "text_color_palette": "green",
+              "text_size": "small",
+              "max_chars": 256,
+              "wrap_text": true,
+              "max_lines": 25,
+              "text": "2 of 2"
+            },
+            {
+              "x": 0,
+              "y": 15,
+              "text_color_palette": "disabled_light_gray",
+              "text_size": "small",
+              "max_chars": 256,
+              "wrap_text": true,
+              "max_lines": 25,
+              "text": "netlink\ntagparser\nnetlink.socket\ngo-cmp\nnative-byte\nsysconf\ncpuid\nnumcpus\ncxxopts\nstduuid\nutfcpp\nlibwifi\nboost\nopenwrt"
+            }
+          ],
+          "target": "dashboard"
+        }
+      ]
+    }
+  ]
+}
