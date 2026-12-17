@@ -1,0 +1,6 @@
+{
+  "enabled": [
+    { "image_path": "assets/statusbar/volume_low.png", "recolor_palette": "black", "x": 0, "y": 0 }
+  ],
+  "disabled": []
+}

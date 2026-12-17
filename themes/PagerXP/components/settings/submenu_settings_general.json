@@ -1,0 +1,125 @@
+{
+  "screen_name": "settings_general_submenu",
+  "status_bar": "default",
+  "windowed_canvas": false,
+  "cache_canvases": false,
+  "button_map": {
+    "a": "select",
+    "b": "back",
+    "up": "previous",
+    "down": "next",
+    "left": "back",
+    "right": "noop"
+  },
+  "background": {
+    "layers": [
+      { "image_path": "assets/details_bg.png", "x": 0, "y": 0 },
+      { "image_path": "assets/dashboard/cp.png", "x": 3, "y": 0 },
+      { "text": "General", "x": 35, "y": 4, "text_color_palette": "white", "text_size": "medium" },
+      { "text": "Details", "x": 14, "y": 42, "text_size": "small", "text_color_palette": "black" }
+    ]
+  },
+  "pages": [
+    {
+      "page_index": 0,
+      "menu_items": [
+        {
+          "id": "Volume",
+          "x": 160,
+          "y": 30,
+          "layers": [
+            { "image_path": "assets/menu.png", "recolor_palette": "black", "x": 1, "y": 4 },
+            { "text": "Volume", "x": 39, "text_color_palette": "black", "y": 4 }
+          ],
+          "selected_layers": [
+            { "image_path": "assets/menu.png", "recolor_palette": "black", "x": 1, "y": 4 },
+            { "image_path": "assets/settings/bodyhighlight.png", "x": 34, "y": 1 },
+            { "text": "Volume", "x": 39, "text_color_palette": "black", "y": 4 },
+            { "text": "Speaker volume", "x": -147, "y": 35, "text_size": "small", "text_color_palette": "black" },
+            { "text": "level.", "x": -147, "y": 53, "text_size": "small", "text_color_palette": "black" }
+          ],
+          "target": "option_dialog_volume",
+          "variable": "$_VOLUME"
+        },
+        {
+          "id": "Vibrate",
+          "x": 160,
+          "y": 65,
+          "layers": [
+            { "variable_name": "$_VIBRATE", "use_template": "checkbox", "x": 5, "y": 5 },
+            { "text": "Vibrate", "x": 39, "text_color_palette": "black", "y": 3 }
+          ],
+          "selected_layers": [
+            { "variable_name": "$_VIBRATE", "use_template": "checkbox", "x": 5, "y": 5 },
+            { "image_path": "assets/settings/bodyhighlight.png", "x": 34, "y": 0 },
+            { "text": "Vibrate", "x": 39, "text_color_palette": "black", "y": 3 },
+            { "text": "Enables the", "x": -147, "y": 0, "text_size": "small", "text_color_palette": "black" },
+            { "text": "vibration motor", "x": -147, "y": 18, "text_size": "small", "text_color_palette": "black" },
+            { "text": "for alerts and", "x": -147, "y": 36, "text_size": "small", "text_color_palette": "black" },
+            { "text": "notifications.", "x": -147, "y": 54, "text_size": "small", "text_color_palette": "black" }
+          ],
+          "target": "inline_toggle",
+          "variable": "$_VIBRATE"
+        },
+        {
+          "id": "Vibrate w/ Ringtone",
+          "x": 160,
+          "y": 100,
+          "layers": [
+            { "variable_name": "$_RINGTONE_VIBRATE", "use_template": "checkbox", "x": 5, "y": 3 },
+            { "text": "Vibrate w/ Ringtone", "x": 39, "text_color_palette": "black", "y": 1 }
+          ],
+          "selected_layers": [
+            { "variable_name": "$_RINGTONE_VIBRATE", "use_template": "checkbox", "x": 5, "y": 3 },
+            { "image_path": "assets/settings/bodyhighlight.png", "x": 34, "y": -2 },
+            { "text": "Vibrate w/ Ringtone", "x": 39, "text_color_palette": "black", "y": 1 },
+            { "text": "Also vibrates", "x": -147, "y": -36, "text_size": "small", "text_color_palette": "black" },
+            { "text": "when a ringtone", "x": -147, "y": -18, "text_size": "small", "text_color_palette": "black" },
+            { "text": "plays. Needs", "x": -147, "y": 0, "text_size": "small", "text_color_palette": "black" },
+            { "text": "Vibrate on.", "x": -147, "y": 18, "text_size": "small", "text_color_palette": "black" }
+          ],
+          "target": "inline_toggle",
+          "variable": "$_RINGTONE_VIBRATE"
+        },
+        {
+          "id": "Theme",
+          "x": 160,
+          "y": 135,
+          "layers": [
+            { "image_path": "assets/menu.png", "recolor_palette": "black", "x": 1, "y": 0 },
+            { "text": "Theme", "x": 39, "text_color_palette": "black", "y": 0 }
+          ],
+          "selected_layers": [
+            { "image_path": "assets/menu.png", "recolor_palette": "black", "x": 1, "y": 0 },
+            { "image_path": "assets/settings/bodyhighlight.png", "x": 35, "y": -3 },
+            { "text": "Theme", "x": 39, "text_color_palette": "black", "y": 0 },
+            { "text": "The UI theme /", "x": -147, "y": -71, "text_size": "small", "text_color_palette": "black" },
+            { "text": "skin used", "x": -147, "y": -53, "text_size": "small", "text_color_palette": "black" },
+            { "text": "across menus.", "x": -147, "y": -35, "text_size": "small", "text_color_palette": "black" }
+          ],
+          "target": "option_dialog",
+          "variable": "$_THEME"
+        },
+        {
+          "id": "DPADLED",
+          "x": 160,
+          "y": 170,
+          "layers": [
+            { "image_path": "assets/menu.png", "recolor_palette": "black", "y": -3, "x": 1 },
+            { "text": "D-Pad LED", "x": 39, "text_color_palette": "black", "y": -2 }
+          ],
+          "selected_layers": [
+            { "image_path": "assets/menu.png", "recolor_palette": "black", "y": -3, "x": 1 },
+            { "image_path": "assets/settings/bodyhighlight.png", "x": 35, "y": -6 },
+            { "text": "D-Pad LED", "x": 39, "text_color_palette": "black", "y": -2 },
+            { "text": "Color of the", "x": -147, "y": -106, "text_size": "small", "text_color_palette": "black" },
+            { "text": "D-pad backlight", "x": -147, "y": -88, "text_size": "small", "text_color_palette": "black" },
+            { "text": "LED.", "x": -147, "y": -70, "text_size": "small", "text_color_palette": "black" }
+          ],
+          "target": "option_dialog_narrow",
+          "variable": "$_DPAD_LED_COLOR"
+        }
+      ]
+    }
+  ]
+}

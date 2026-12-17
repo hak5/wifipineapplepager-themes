@@ -1,0 +1,110 @@
+{
+  "background": {
+    "cache_canvases": false,
+    "layers": [],
+    "background_color": { "r": 0, "g": 0, "b": 0 }
+  },
+  "status_bar_items": {
+    "Time": {
+      "x": 394,
+      "y": 200,
+      "layers": {
+        "default": []
+      },
+      "recolor_palette": "black"
+    },
+    "Battery": {
+      "x": 348,
+      "y": 201,
+      "layers": {
+        "discharging": [
+          { "image_path": "assets/statusbar/dashboard_battery_text_black.png", "x": 4, "y": -2 }
+        ],
+        "charging_25": [
+          { "image_path": "assets/statusbar/dashboard_battery_charge_25_black.png", "x": 4, "y": -2 }
+        ],
+        "charging_50": [
+          { "image_path": "assets/statusbar/dashboard_battery_charge_50_black.png", "x": 4, "y": -2 }
+        ],
+        "charging_75": [
+          { "image_path": "assets/statusbar/dashboard_battery_charge_75_black.png", "x": 4, "y": -2 }
+        ],
+        "charging_100": [
+          { "image_path": "assets/statusbar/dashboard_battery_charge_100_black.png", "x": 4, "y": -2 }
+        ],
+        "charged": [
+          { "image_path": "assets/statusbar/dashboard_battery_full_black.png", "x": 4, "y": -2 }
+        ]
+      }
+    },
+    "FrequencyIndicators": {
+      "x": 326,
+      "y": 197,
+      "layers": {
+        "2": [
+          { "image_path": "assets/statusbar/ghz_2.png", "recolor_palette": "black" }
+        ],
+        "25": [
+          { "image_path": "assets/statusbar/ghz_25.png", "recolor_palette": "black" }
+        ],
+        "256": [
+          { "image_path": "assets/statusbar/ghz_256.png", "recolor_palette": "black" }
+        ],
+        "26": [
+          { "image_path": "assets/statusbar/ghz_26.png", "recolor_palette": "black" }
+        ],
+        "56": [
+          { "image_path": "assets/statusbar/ghz_56.png", "recolor_palette": "black" }
+        ],
+        "5": [
+          { "image_path": "assets/statusbar/ghz_5.png", "recolor_palette": "black" }
+        ],
+        "6": [
+          { "image_path": "assets/statusbar/ghz_6.png", "recolor_palette": "black" }
+        ],
+        "off": [
+          { "image_path": "assets/statusbar/ghz_off.png", "recolor_palette": "black" }
+        ]
+      }
+    },
+    "WifiClient": {
+      "x": 274,
+      "y": 197,
+      "layers": {
+        "disabled": [
+          { "image_path": "assets/statusbar/wifi_off.png", "x": 0, "y": 0 }
+        ],
+        "connected": [
+          { "image_path": "assets/statusbar/wifi_on_connected.png", "x": 0, "y": 0, "recolor_palette": "black" }
+        ],
+        "disconnected": [
+          { "image_path": "assets/statusbar/wifi_on_disconnected.png", "x": 0, "y": 0, "recolor_palette": "black" }
+        ]
+      }
+    },
+    "BTScan": {
+      "x": 300,
+      "y": 197,
+      "layers": {
+        "off": [
+          { "image_path": "assets/statusbar/bt_scan.png", "recolor_palette": "gray" }
+        ],
+        "both": [
+          { "image_path": "assets/statusbar/bt_mode_both.png", "recolor_palette": "cyan" }
+        ],
+        "both_active": [
+          { "image_path": "assets/statusbar/bt_mode_both.png", "recolor_palette": "orange" }
+        ],
+        "classic": [
+          { "image_path": "assets/statusbar/bt_mode_classic.png", "recolor_palette": "cyan" }
+        ],
+        "le": [
+          { "image_path": "assets/statusbar/bt_mode_le.png", "recolor_palette": "cyan" }
+        ],
+        "le_active": [
+          { "image_path": "assets/statusbar/bt_mode_le.png", "recolor_palette": "orange" }
+        ]
+      }
+    }
+  }
+}
