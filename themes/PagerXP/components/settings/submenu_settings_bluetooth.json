@@ -1,0 +1,210 @@
+{
+  "screen_name": "settings_bluetooth_submenu",
+  "status_bar": "network",
+  "windowed_canvas": false,
+  "cache_canvases": false,
+  "button_map": {
+    "a": "select",
+    "b": "back",
+    "up": "previous",
+    "down": "next",
+    "left": "back",
+    "right": "noop"
+  },
+  "background": {
+    "layers": [
+      { "image_path": "assets/details_bg.png", "x": 0, "y": 0 },
+      { "image_path": "assets/scrollbar.png", "x": 459, "y": 30 },
+      { "image_path": "assets/dashboard/cp.png", "x": 3, "y": 0 },
+      { "text": "Bluetooth", "x": 35, "y": 4, "text_color_palette": "white", "text_size": "medium" },
+      { "text": "Details", "x": 14, "y": 42, "text_size": "small", "text_color_palette": "black" }
+    ]
+  },
+  "pages": [
+    {
+      "page_index": 0,
+      "menu_items": [
+        {
+          "id": "BT Scan Mode",
+          "x": 160,
+          "y": 30,
+          "layers": [
+            { "image_path": "assets/slider.png", "x": 299, "y": 17 },
+            { "image_path": "assets/menu.png", "recolor_palette": "black", "x": 1, "y": 4 },
+            { "variable_name": "$_BT_SCAN_MODE", "x": 169, "string_template": { "text_color_palette": "red" }, "y": 4 },
+            { "text": "Scan Mode", "x": 39, "text_color_palette": "black", "y": 4 }
+          ],
+          "selected_layers": [
+            { "image_path": "assets/slider.png", "x": 299, "y": 17 },
+            { "image_path": "assets/menu.png", "recolor_palette": "black", "x": 1, "y": 4 },
+            { "variable_name": "$_BT_SCAN_MODE", "x": 169, "string_template": { "text_color_palette": "red" }, "y": 4 },
+            { "image_path": "assets/settings/bodyhighlight.png", "x": 34, "y": 1 },
+            { "text": "Scan Mode", "x": 39, "text_color_palette": "black", "y": 4 },
+            { "text": "Radios scanned", "x": -146, "y": 35, "text_size": "small", "text_color_palette": "black" },
+            { "text": "BT + BLE", "x": -146, "y": 52, "text_size": "small", "text_color_palette": "gray" },
+            { "text": "both", "x": -67, "y": 52, "text_size": "small", "text_color_palette": "black" },
+            { "text": "BT only", "x": -146, "y": 68, "text_size": "small", "text_color_palette": "gray" },
+            { "text": "Classic", "x": -79, "y": 68, "text_size": "small", "text_color_palette": "black" },
+            { "text": "LE only", "x": -146, "y": 85, "text_size": "small", "text_color_palette": "gray" },
+            { "text": "BLE", "x": -79, "y": 85, "text_size": "small", "text_color_palette": "black" },
+            { "text": "Classic can", "x": -146, "y": 101, "text_size": "small", "text_color_palette": "black" },
+            { "text": "impact 2.4", "x": -148, "y": 118, "text_size": "small", "text_color_palette": "black" },
+            { "text": "Wi-Fi", "x": -146, "y": 135, "text_size": "small", "text_color_palette": "black" }
+          ],
+          "target": "option_dialog",
+          "variable": "$_BT_SCAN_MODE"
+        },
+        {
+          "id": "BT Active Scan",
+          "x": 160,
+          "y": 65,
+          "layers": [
+            { "variable_name": "$_BT_ACTIVE_SCAN", "use_template": "checkbox", "x": 4, "y": 5 },
+            { "text": "Active Scan", "x": 39, "text_color_palette": "black", "y": 3 }
+          ],
+          "selected_layers": [
+            { "variable_name": "$_BT_ACTIVE_SCAN", "use_template": "checkbox", "x": 4, "y": 5 },
+            { "image_path": "assets/settings/bodyhighlight.png", "x": 34, "y": 0 },
+            { "text": "Active Scan", "x": 39, "text_color_palette": "black", "y": 3 },
+            { "text": "Asks BLE", "x": -146, "y": 0, "text_size": "small", "text_color_palette": "black" },
+            { "text": "devices for a", "x": -146, "y": 18, "text_size": "small", "text_color_palette": "black" },
+            { "text": "scan response:", "x": -146, "y": 35, "text_size": "small", "text_color_palette": "black" },
+            { "text": "more names, ", "x": -146, "y": 53, "text_size": "small", "text_color_palette": "black" },
+            { "text": "but the Pager.", "x": -146, "y": 70, "text_size": "small", "text_color_palette": "black" },
+            { "text": "transmits.", "x": -146, "y": 88, "text_size": "small", "text_color_palette": "black" }
+          ],
+          "target": "inline_toggle",
+          "variable": "$_BT_ACTIVE_SCAN"
+        },
+        {
+          "id": "BT Name Lookup",
+          "x": 160,
+          "y": 100,
+          "layers": [
+            { "variable_name": "$_BT_NAME_LOOKUP", "use_template": "checkbox", "x": 4, "y": 3 },
+            { "text": "Name Lookup", "x": 39, "text_color_palette": "black", "y": 1 }
+          ],
+          "selected_layers": [
+            { "variable_name": "$_BT_NAME_LOOKUP", "use_template": "checkbox", "x": 4, "y": 3 },
+            { "image_path": "assets/settings/bodyhighlight.png", "x": 34, "y": -2 },
+            { "text": "Name Lookup", "x": 39, "text_color_palette": "black", "y": 1 },
+            { "text": "Get BT names", "x": -146, "y": -38, "text_size": "small", "text_color_palette": "black" },
+            { "text": "On", "x": -146, "y": -18, "text_size": "small", "text_color_palette": "gray" },
+            { "text": "pages for", "x": -114, "y": -18, "text_size": "small", "text_color_palette": "black" },
+            { "text": "names", "x": -114, "y": -2, "text_size": "small", "text_color_palette": "black" },
+            { "text": "Off", "x": -146, "y": 15, "text_size": "small", "text_color_palette": "gray" },
+            { "text": "no paging", "x": -114, "y": 15, "text_size": "small", "text_color_palette": "black" },
+            { "text": "Paging can", "x": -146, "y": 34, "text_size": "small", "text_color_palette": "black" },
+            { "text": "impact 2.4", "x": -148, "y": 52, "text_size": "small", "text_color_palette": "black" },
+            { "text": "Wi-Fi", "x": -146, "y": 70, "text_size": "small", "text_color_palette": "black" }
+          ],
+          "target": "inline_toggle",
+          "variable": "$_BT_NAME_LOOKUP"
+        },
+        {
+          "id": "Classic Sweep",
+          "x": 160,
+          "y": 135,
+          "layers": [
+            { "image_path": "assets/menu.png", "recolor_palette": "black", "x": 1, "y": 0 },
+            { "text": "Classic Sweep", "x": 39, "text_color_palette": "black" }
+          ],
+          "selected_layers": [
+            { "image_path": "assets/menu.png", "recolor_palette": "black", "x": 1, "y": 0 },
+            { "image_path": "assets/settings/bodyhighlight.png", "x": 34, "y": -3 },
+            { "text": "Classic Sweep", "x": 39, "text_color_palette": "black" },
+            { "text": "Round / pause", "x": -146, "y": -73, "text_size": "small", "text_color_palette": "black" },
+            { "text": "Mobile", "x": -146, "y": -57, "text_size": "small", "text_color_palette": "gray" },
+            { "text": "2.5/5s", "x": -67, "y": -57, "text_size": "small", "text_color_palette": "black" },
+            { "text": "Light", "x": -146, "y": -41, "text_size": "small", "text_color_palette": "gray" },
+            { "text": "2.5/20s", "x": -76, "y": -41, "text_size": "small", "text_color_palette": "black" },
+            { "text": "Balanced", "x": -146, "y": -25, "text_size": "small", "text_color_palette": "gray" },
+            { "text": "2.5/8s", "x": -67, "y": -25, "text_size": "small", "text_color_palette": "black" },
+            { "text": "Aggressive", "x": -146, "y": -10, "text_size": "small", "text_color_palette": "gray" },
+            { "text": "10/6s", "x": -58, "y": -10, "text_size": "small", "text_color_palette": "black" },
+            { "text": "Heavy sweeps", "x": -146, "y": 6, "text_size": "small", "text_color_palette": "black" },
+            { "text": "can impact 2.4", "x": -146, "y": 22, "text_size": "small", "text_color_palette": "black" },
+            { "text": "Wi-Fi", "x": -146, "y": 38, "text_size": "small", "text_color_palette": "black" }
+          ],
+          "target": "option_dialog",
+          "variable": "$_BT_CLASSIC_SWEEP"
+        },
+        {
+          "id": "Scan Coded PHY",
+          "x": 160,
+          "y": 170,
+          "layers": [
+            { "variable_name": "$_BT_CODED_PHY", "use_template": "checkbox", "x": 4, "y": 0 },
+            { "text": "Scan Coded PHY", "x": 39, "text_color_palette": "black", "y": -2 }
+          ],
+          "selected_layers": [
+            { "variable_name": "$_BT_CODED_PHY", "use_template": "checkbox", "x": 4, "y": 0 },
+            { "image_path": "assets/settings/bodyhighlight.png", "x": 34, "y": -5 },
+            { "text": "Scan Coded PHY", "x": 39, "text_color_palette": "black", "y": -2 },
+            { "text": "LE Coded PHY", "x": -147, "y": -105, "text_size": "small", "text_color_palette": "black" },
+            { "text": "On", "x": -147, "y": -73, "text_size": "small", "text_color_palette": "gray" },
+            { "text": "long-range LE", "x": -130, "y": -73, "text_size": "small", "text_color_palette": "black" },
+            { "text": "Off", "x": -147, "y": -55, "text_size": "small", "text_color_palette": "gray" },
+            { "text": "1M only", "x": -119, "y": -55, "text_size": "small", "text_color_palette": "black" },
+            { "text": "No extra range,", "x": -147, "y": -32, "text_size": "small", "text_color_palette": "black" },
+            { "text": "splits scan", "x": -147, "y": -15, "text_size": "small", "text_color_palette": "black" },
+            { "text": "time", "x": -147, "y": 2, "text_size": "small", "text_color_palette": "black" }
+          ],
+          "target": "inline_toggle",
+          "variable": "$_BT_CODED_PHY"
+        }
+      ]
+    },
+    {
+      "page_index": 1,
+      "menu_items": [
+        {
+          "id": "Save to BT DB",
+          "x": 160,
+          "y": 30,
+          "layers": [
+            { "image_path": "assets/slider.png", "x": 299, "y": 106 },
+            { "variable_name": "$_BT_PERSIST_DB", "use_template": "checkbox", "y": 6, "x": 5 },
+            { "text": "Save to DB", "x": 39, "text_color_palette": "black", "y": 4 }
+          ],
+          "selected_layers": [
+            { "image_path": "assets/slider.png", "x": 299, "y": 106 },
+            { "variable_name": "$_BT_PERSIST_DB", "use_template": "checkbox", "y": 6, "x": 5 },
+            { "image_path": "assets/settings/bodyhighlight.png", "x": 34, "y": 1 },
+            { "text": "Save to DB", "x": 39, "text_color_palette": "black", "y": 4 },
+            { "text": "Logs Bluetooth", "x": -147, "y": 35, "text_size": "small", "text_color_palette": "black" },
+            { "text": "devices to", "x": -147, "y": 53, "text_size": "small", "text_color_palette": "black" },
+            { "text": "/root/recon/", "x": -147, "y": 71, "text_size": "small", "text_color_palette": "black" },
+            { "text": "blue5.db, like", "x": -147, "y": 89, "text_size": "small", "text_color_palette": "black" },
+            { "text": "Save to Recon", "x": -147, "y": 107, "text_size": "small", "text_color_palette": "black" },
+            { "text": "DB for Wi-Fi.", "x": -147, "y": 125, "text_size": "small", "text_color_palette": "black" }
+          ],
+          "target": "inline_toggle",
+          "variable": "$_BT_PERSIST_DB"
+        },
+        {
+          "id": "Ignore Random",
+          "x": 160,
+          "y": 65,
+          "layers": [
+            { "variable_name": "$_BT_DISCARD_RANDOM", "use_template": "checkbox", "y": 5, "x": 5 },
+            { "text": "Ignore Random", "x": 39, "text_color_palette": "black", "y": 3 }
+          ],
+          "selected_layers": [
+            { "variable_name": "$_BT_DISCARD_RANDOM", "use_template": "checkbox", "y": 5, "x": 5 },
+            { "image_path": "assets/settings/bodyhighlight.png", "x": 34, "y": 0 },
+            { "text": "Ignore Random", "x": 39, "text_color_palette": "black", "y": 3 },
+            { "text": "Ignores BLE", "x": -147, "y": -1, "text_size": "small", "text_color_palette": "black" },
+            { "text": "devices with a", "x": -147, "y": 17, "text_size": "small", "text_color_palette": "black" },
+            { "text": "random address", "x": -147, "y": 35, "text_size": "small", "text_color_palette": "black" },
+            { "text": "(privacy). ", "x": -147, "y": 53, "text_size": "small", "text_color_palette": "black" },
+            { "text": "They rotate it", "x": -147, "y": 71, "text_size": "small", "text_color_palette": "black" },
+            { "text": "often.", "x": -147, "y": 88, "text_size": "small", "text_color_palette": "black" }
+          ],
+          "target": "inline_toggle",
+          "variable": "$_BT_DISCARD_RANDOM"
+        }
+      ]
+    }
+  ]
+}

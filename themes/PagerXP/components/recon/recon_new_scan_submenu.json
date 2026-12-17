@@ -1,0 +1,66 @@
+{
+  "screen_name": "recon_new_scan_submenu",
+  "windowed_canvas": true,
+  "cache_canvases": false,
+  "button_map": {
+    "a": "select",
+    "b": "back",
+    "up": "previous",
+    "down": "next",
+    "left": "noop",
+    "right": "noop"
+  },
+  "background": {
+    "layers": [
+      { "image_path": "assets/alert_dialog_bg_term_help.png" },
+      { "text": "Settings", "text_color_palette": "white", "x": 51, "y": 4 },
+      { "text": "Start new scan:", "x": 45, "y": 24, "text_size": "large", "text_color_palette": "black", "center_text_within": { "draw_bounds": false, "start_x": 40, "end_x": 440, "start_y": 32, "end_y": 52 } }
+    ]
+  },
+  "pages": [
+    {
+      "page_index": 0,
+      "menu_items": [
+        {
+          "id": "Both",
+          "x": 160,
+          "y": 70,
+          "layers": [
+            { "text": "Both", "x": 56, "text_color_palette": "black", "y": 1 }
+          ],
+          "selected_layers": [
+            { "image_path": "assets/settings/bodyhighlight.png", "x": -50, "y": -2 },
+            { "text": "Both", "x": 56, "text_color_palette": "black", "y": 1 }
+          ],
+          "target": "function_recon_new_scan_all"
+        },
+        {
+          "id": "WiFi",
+          "x": 160,
+          "y": 105,
+          "layers": [
+            { "text": "WiFi", "x": 56, "text_color_palette": "black", "y": 1 }
+          ],
+          "selected_layers": [
+            { "image_path": "assets/settings/bodyhighlight.png", "x": -50, "y": -2 },
+            { "text": "WiFi", "x": 56, "text_color_palette": "black", "y": 1 }
+          ],
+          "target": "function_recon_new_scan_wifi"
+        },
+        {
+          "id": "Bluetooth",
+          "x": 160,
+          "y": 140,
+          "layers": [
+            { "text": "Bluetooth", "x": 24, "text_color_palette": "black", "y": 1 }
+          ],
+          "selected_layers": [
+            { "image_path": "assets/settings/bodyhighlight.png", "x": -50, "y": -2 },
+            { "text": "Bluetooth", "x": 24, "text_color_palette": "black", "y": 1 }
+          ],
+          "target": "function_recon_new_scan_bt"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "background": {
+    "cache_canvases": false,
+    "layers": [],
+    "background_color": { "r": 0, "g": 0, "b": 0 }
+  },
+  "status_bar_items": {
+    "Time": {
+      "x": 394,
+      "y": 200,
+      "layers": {
+        "default": []
+      },
+      "recolor_palette": "black"
+    },
+    "Battery": {
+      "x": 348,
+      "y": 201,
+      "layers": {
+        "discharging": [
+          { "image_path": "assets/statusbar/dashboard_battery_text_black.png", "x": 4, "y": -2 }
+        ],
+        "charging_25": [
+          { "image_path": "assets/statusbar/dashboard_battery_charge_25_black.png", "x": 4, "y": -2 }
+        ],
+        "charging_50": [
+          { "image_path": "assets/statusbar/dashboard_battery_charge_50_black.png", "x": 4, "y": -2 }
+        ],
+        "charging_75": [
+          { "image_path": "assets/statusbar/dashboard_battery_charge_75_black.png", "x": 4, "y": -2 }
+        ],
+        "charging_100": [
+          { "image_path": "assets/statusbar/dashboard_battery_charge_100_black.png", "x": 4, "y": -2 }
+        ],
+        "charged": [
+          { "image_path": "assets/statusbar/dashboard_battery_full_black.png", "x": 4, "y": -2 }
+        ]
+      }
+    }
+  }
+}

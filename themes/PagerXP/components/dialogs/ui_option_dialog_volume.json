@@ -1,0 +1,180 @@
+{
+  "template": {
+    "screen_name": "option_picker",
+    "windowed_canvas": true,
+    "cache_canvases": true,
+    "background": {
+      "layers": [
+        { "image_path": "assets/alert_dialog_bg_term_help.png", "x": 0, "y": 0 },
+        { "text": "Please Select...", "text_color_palette": "white", "x": 51, "y": 4 }
+      ]
+    },
+    "pages": [
+      {
+        "menu_items": [
+          {
+            "id": "Slot0",
+            "layers": [
+              { "variable_name": "$_LIST_ITEM", "x": 145, "y": 70, "use_template": "option_dialog_string" },
+              { "variable_name": "$_LIST_ITEM", "x": 111, "y": 72, "use_template": "radio" },
+              { "variable_name": "$_LIST_ITEM", "x": 185, "y": 41, "use_template": "volume_mute" }
+            ],
+            "selected_layers": [
+              { "variable_name": "$_LIST_ITEM", "x": 145, "y": 70, "use_template": "option_dialog_string_selected" },
+              { "variable_name": "$_LIST_ITEM", "x": 111, "y": 72, "use_template": "radio" },
+              { "variable_name": "$_LIST_ITEM", "x": 185, "y": 41, "use_template": "volume_mute" },
+              { "image_path": "assets/settings/listhighlight.png", "x": 140, "y": 68 }
+            ],
+            "target": "select",
+            "button_map": {
+              "a": "select",
+              "b": "back",
+              "up": "previous",
+              "down": "next",
+              "left": "noop",
+              "right": "select_menu"
+            }
+          },
+          {
+            "id": "Slot1",
+            "layers": [
+              { "variable_name": "$_LIST_ITEM", "x": 145, "y": 100, "use_template": "option_dialog_string" },
+              { "variable_name": "$_LIST_ITEM", "x": 111, "y": 102, "use_template": "radio" },
+              { "variable_name": "$_LIST_ITEM", "x": 185, "y": 41, "use_template": "volume_low" }
+            ],
+            "selected_layers": [
+              { "variable_name": "$_LIST_ITEM", "x": 145, "y": 100, "use_template": "option_dialog_string_selected" },
+              { "variable_name": "$_LIST_ITEM", "x": 111, "y": 102, "use_template": "radio" },
+              { "variable_name": "$_LIST_ITEM", "x": 185, "y": 41, "use_template": "volume_low" },
+              { "image_path": "assets/settings/listhighlight.png", "x": 140, "y": 98 }
+            ],
+            "target": "select",
+            "button_map": {
+              "a": "select",
+              "b": "back",
+              "up": "previous",
+              "down": "next",
+              "left": "noop",
+              "right": "select_menu"
+            }
+          },
+          {
+            "id": "Slot2",
+            "layers": [
+              { "variable_name": "$_LIST_ITEM", "x": 145, "y": 130, "use_template": "option_dialog_string" },
+              { "variable_name": "$_LIST_ITEM", "x": 111, "y": 132, "use_template": "radio" },
+              { "variable_name": "$_LIST_ITEM", "x": 185, "y": 41, "use_template": "volume_medium" }
+            ],
+            "selected_layers": [
+              { "variable_name": "$_LIST_ITEM", "x": 145, "y": 130, "use_template": "option_dialog_string_selected" },
+              { "variable_name": "$_LIST_ITEM", "x": 111, "y": 132, "use_template": "radio" },
+              { "variable_name": "$_LIST_ITEM", "x": 185, "y": 41, "use_template": "volume_medium" },
+              { "image_path": "assets/settings/listhighlight.png", "x": 140, "y": 128 }
+            ],
+            "target": "select",
+            "button_map": {
+              "a": "select",
+              "b": "back",
+              "up": "previous",
+              "down": "next",
+              "left": "noop",
+              "right": "select_menu"
+            }
+          },
+          {
+            "id": "Slot3",
+            "layers": [
+              { "variable_name": "$_LIST_ITEM", "x": 145, "y": 160, "use_template": "option_dialog_string" },
+              { "variable_name": "$_LIST_ITEM", "x": 111, "y": 162, "use_template": "radio" },
+              { "variable_name": "$_LIST_ITEM", "x": 185, "y": 41, "use_template": "volume_high" }
+            ],
+            "selected_layers": [
+              { "variable_name": "$_LIST_ITEM", "x": 145, "y": 160, "use_template": "option_dialog_string_selected" },
+              { "variable_name": "$_LIST_ITEM", "x": 111, "y": 162, "use_template": "radio" },
+              { "variable_name": "$_LIST_ITEM", "x": 185, "y": 41, "use_template": "volume_high" },
+              { "image_path": "assets/settings/listhighlight.png", "x": 140, "y": 158 }
+            ],
+            "target": "select",
+            "button_map": {
+              "a": "select",
+              "b": "back",
+              "up": "previous",
+              "down": "next",
+              "left": "noop",
+              "right": "select_menu"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "save_cancel_menu": {
+    "screen_name": "option_picker",
+    "background": {
+      "layers": []
+    },
+    "pages": [
+      {
+        "menu_items": [
+          {
+            "id": "Save",
+            "layers": [
+              { "image_path": "assets/confirmation_dialog/generic_confirmation_button_deselected.png", "x": 343, "y": 90 },
+              { "text": "Save", "x": 363, "y": 94, "text_size": "small", "text_color_palette": "black" },
+              { "_comment": "this is just a required cache busting hack", "variable_name": "$_LIST_ITEM" }
+            ],
+            "selected_layers": [
+              { "image_path": "assets/confirmation_dialog/generic_confirmation_button_selected.png", "x": 343, "y": 90 },
+              { "text": "Save", "x": 363, "y": 94, "text_size": "small", "text_color_palette": "black" },
+              {
+                "_comment": "this is just a required cache busting hack",
+                "variable": "$_LIST_ITEM"
+              }
+            ],
+            "target": "save",
+            "button_map": {
+              "a": "select",
+              "b": "select_list",
+              "up": "previous",
+              "down": "next",
+              "left": "select_list",
+              "right": "noop"
+            }
+          },
+          {
+            "id": "Cancel",
+            "layers": [
+              { "image_path": "assets/confirmation_dialog/generic_confirmation_button_deselected.png", "x": 343, "y": 123 },
+              { "text": "Cancel", "x": 354, "y": 127, "text_size": "small", "text_color_palette": "black" },
+              { "_comment": "this is just a required cache busting hack", "variable_name": "$_LIST_ITEM" }
+            ],
+            "selected_layers": [
+              { "image_path": "assets/confirmation_dialog/generic_confirmation_button_selected.png", "x": 343, "y": 123 },
+              { "text": "Cancel", "x": 354, "y": 127, "text_size": "small", "text_color_palette": "black" },
+              {
+                "_comment": "this is just a required cache busting hack",
+                "variable": "$_LIST_ITEM"
+              }
+            ],
+            "target": "back",
+            "button_map": {
+              "a": "select",
+              "b": "select_list",
+              "up": "previous",
+              "down": "next",
+              "left": "select_list",
+              "right": "noop"
+            }
+          },
+          {
+            "id": "Title",
+            "unselectable": true,
+            "layers": [
+              { "variable_name": "$_INPUT_NAME", "x": 75, "y": 35, "use_template": "string_title" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

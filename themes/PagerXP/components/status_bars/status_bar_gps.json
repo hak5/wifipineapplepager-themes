@@ -1,0 +1,119 @@
+{
+  "background": {
+    "cache_canvases": false,
+    "layers": [],
+    "background_color": { "r": 0, "g": 0, "b": 0 }
+  },
+  "status_bar_items": {
+    "Time": {
+      "x": 394,
+      "y": 200,
+      "layers": {
+        "default": []
+      },
+      "recolor_palette": "black"
+    },
+    "Battery": {
+      "x": 348,
+      "y": 201,
+      "layers": {
+        "discharging": [
+          { "image_path": "assets/statusbar/dashboard_battery_text_black.png", "x": 4, "y": -2 }
+        ],
+        "charging_25": [
+          { "image_path": "assets/statusbar/dashboard_battery_charge_25_black.png", "x": 4, "y": -2 }
+        ],
+        "charging_50": [
+          { "image_path": "assets/statusbar/dashboard_battery_charge_50_black.png", "x": 4, "y": -2 }
+        ],
+        "charging_75": [
+          { "image_path": "assets/statusbar/dashboard_battery_charge_75_black.png", "x": 4, "y": -2 }
+        ],
+        "charging_100": [
+          { "image_path": "assets/statusbar/dashboard_battery_charge_100_black.png", "x": 4, "y": -2 }
+        ],
+        "charged": [
+          { "image_path": "assets/statusbar/dashboard_battery_full_black.png", "x": 4, "y": -2 }
+        ]
+      }
+    },
+    "Volume": {
+      "x": 326,
+      "y": 198,
+      "layers": {
+        "mute": [
+          { "image_path": "assets/statusbar/mute.png", "recolor_palette": "black" }
+        ],
+        "low": [
+          { "image_path": "assets/statusbar/volume_low.png", "recolor_palette": "black" }
+        ],
+        "medium": [
+          { "image_path": "assets/statusbar/volume_medium.png", "recolor_palette": "black" }
+        ],
+        "high": [
+          { "image_path": "assets/statusbar/volume_high.png", "recolor_palette": "black" }
+        ]
+      }
+    },
+    "Brightness": {
+      "x": 300,
+      "y": 198,
+      "layers": {
+        "15": [
+          { "image_path": "assets/statusbar/dashboard_brightness_2.png", "recolor_palette": "black" }
+        ],
+        "25": [
+          { "image_path": "assets/statusbar/dashboard_brightness_3.png", "recolor_palette": "black" }
+        ],
+        "50": [
+          { "image_path": "assets/statusbar/dashboard_brightness_5.png", "recolor_palette": "black" }
+        ],
+        "75": [
+          { "image_path": "assets/statusbar/dashboard_brightness_7.png", "recolor_palette": "black" }
+        ],
+        "100": [
+          { "image_path": "assets/statusbar/dashboard_brightness_8.png", "recolor_palette": "black" }
+        ]
+      }
+    },
+    "Vibrate": {
+      "x": 268,
+      "y": 199,
+      "layers": {
+        "on": [
+          { "image_path": "assets/statusbar/vibrate.png", "x": 0, "y": 0, "recolor_palette": "black" }
+        ],
+        "off": [
+          { "image_path": "assets/statusbar/vibrate.png", "x": 0, "y": 0, "recolor_palette": "gray" }
+        ]
+      }
+    },
+    "GPS": {
+      "x": 241,
+      "y": 197,
+      "layers": {
+        "on": [
+          { "image_path": "assets/statusbar/gps.png", "recolor_palette": "black" }
+        ],
+        "off": [
+          { "image_path": "assets/statusbar/gps.png", "recolor_palette": "gray" }
+        ],
+        "disconnected": [
+          { "image_path": "assets/statusbar/gps.png", "recolor_palette": "gray" }
+        ],
+        "nofix": [
+          { "image_path": "assets/statusbar/gps.png", "recolor_palette": "red" }
+        ],
+        "weak": [
+          { "image_path": "assets/statusbar/gps.png", "recolor_palette": "orange" }
+        ],
+        "acquiring": [
+          { "image_path": "assets/statusbar/gps.png", "recolor_palette": "yellow" }
+        ],
+        "fix": [
+          { "image_path": "assets/statusbar/gps.png", "recolor_palette": "green" }
+        ]
+      }
+    }
+  }
+}
