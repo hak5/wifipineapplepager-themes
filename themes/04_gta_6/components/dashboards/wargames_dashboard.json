@@ -1,0 +1,181 @@
+{
+  "screen_name": "main_dashboard",
+  "status_bar": "default",
+  "windowed_canvas": false,
+  "cache_canvases": true,
+  "button_map": {
+    "a": "select",
+    "b": "noop",
+    "up": "previous",
+    "down": "next",
+    "left": "previous",
+    "right": "next"
+  },
+  "background": {
+    "layers": [
+      {
+        "image_path": "assets/dashboard/wargames_bg_updated.png",
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "background_color": {
+      "r": 0,
+      "g": 0,
+      "b": 0
+    }
+  },
+  "menu_items": [
+    {
+      "id": "pagerportal",
+      "layers": [
+        {
+          "image_path": "assets/dashboard/nav_0.png",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "selected_layers": [
+        {
+          "image_path": "assets/dashboard/nav_0_on.png",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "image_path": "assets/dashboard/label_0.png",
+          "x": 4,
+          "y": -57
+        }
+      ],
+      "x": 16,
+      "y": 166,
+      "target": "pager_portal_dashboard"
+    },
+    {
+      "id": "ALERTS",
+      "layers": [
+        {
+          "image_path": "assets/dashboard/nav_1.png",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "selected_layers": [
+        {
+          "image_path": "assets/dashboard/nav_1_on.png",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "image_path": "assets/dashboard/label_1.png",
+          "x": -39,
+          "y": -54
+        }
+      ],
+      "x": 59,
+      "y": 163,
+      "target": "alerts_dashboard"
+    },
+    {
+      "id": "PAYLOADS",
+      "layers": [
+        {
+          "image_path": "assets/dashboard/nav_2.png",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "selected_layers": [
+        {
+          "image_path": "assets/dashboard/nav_2_on.png",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "image_path": "assets/dashboard/label_2.png",
+          "x": -82,
+          "y": -51
+        }
+      ],
+      "x": 102,
+      "y": 160,
+      "target": "payloads_dashboard",
+      "variable": "$_PAYLOAD_CATEGORIES"
+    },
+    {
+      "id": "RECON",
+      "layers": [
+        {
+          "image_path": "assets/dashboard/nav_3.png",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "selected_layers": [
+        {
+          "image_path": "assets/dashboard/nav_3_on.png",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "image_path": "assets/dashboard/label_3.png",
+          "x": -125,
+          "y": -48
+        }
+      ],
+      "x": 145,
+      "y": 157,
+      "target": "recon_dashboard"
+    },
+    {
+      "id": "PINEAP",
+      "layers": [
+        {
+          "image_path": "assets/dashboard/nav_4.png",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "selected_layers": [
+        {
+          "image_path": "assets/dashboard/nav_4_on.png",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "image_path": "assets/dashboard/label_4.png",
+          "x": -168,
+          "y": -45
+        }
+      ],
+      "x": 188,
+      "y": 154,
+      "target": "pineap_menu"
+    },
+    {
+      "id": "SETTINGS",
+      "layers": [
+        {
+          "image_path": "assets/dashboard/nav_5.png",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "selected_layers": [
+        {
+          "image_path": "assets/dashboard/nav_5_on.png",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "image_path": "assets/dashboard/label_5.png",
+          "x": -211,
+          "y": -42
+        }
+      ],
+      "x": 231,
+      "y": 151,
+      "target": "settings_menu"
+    }
+  ]
+}
