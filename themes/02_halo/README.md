@@ -1,6 +1,6 @@
 # Halo
 
-The gold visor reflects the light of the ringworld. A cyan outline picks out the active control in a single row of six, leaving the landscape visible above it.
+The gold visor reflects the light of the ringworld. Six navigation icons are arranged in two rows of three, with a bright cyan highlight marking the selected item.
 
 ![Halo Dashboard](preview.png)
 
