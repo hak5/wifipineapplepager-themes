@@ -1,0 +1,245 @@
+{
+  "input_area": {
+    "x": 15,
+    "y": 19,
+    "width": 422,
+    "max_characters": 17,
+    "background": {
+      "layers": []
+    },
+    "per_key_canvas_cache": false
+  },
+  "qwerty": {
+    "screen_name": "US_keyboard_hex",
+    "background": {
+      "background_color": { "r": 0, "g": 0, "b": 0 },
+      "layers": [
+        { "image_path": "assets/keyboard/keyboard_layout_hex.png", "x": 0, "y": 0 }
+      ]
+    },
+    "rows": [
+      [
+        {
+          "id": "0",
+          "x": 11,
+          "y": 57,
+          "layers": [
+            { "text": "0", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "black" }
+          ],
+          "selected_layers": [
+            { "image_path": "assets/keyboard/_hex-bg.png" },
+            { "text": "0", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "white" }
+          ]
+        },
+        {
+          "id": "1",
+          "x": 88,
+          "y": 57,
+          "layers": [
+            { "text": "1", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "black" }
+          ],
+          "selected_layers": [
+            { "image_path": "assets/keyboard/_hex-bg.png" },
+            { "text": "1", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "white" }
+          ]
+        },
+        {
+          "id": "2",
+          "x": 165,
+          "y": 57,
+          "layers": [
+            { "text": "2", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "black" }
+          ],
+          "selected_layers": [
+            { "image_path": "assets/keyboard/_hex-bg.png" },
+            { "text": "2", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "white" }
+          ]
+        },
+        {
+          "id": "3",
+          "x": 242,
+          "y": 57,
+          "layers": [
+            { "text": "3", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "black" }
+          ],
+          "selected_layers": [
+            { "image_path": "assets/keyboard/_hex-bg.png" },
+            { "text": "3", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "white" }
+          ]
+        },
+        {
+          "id": "4",
+          "x": 319,
+          "y": 57,
+          "layers": [
+            { "text": "4", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "black" }
+          ],
+          "selected_layers": [
+            { "image_path": "assets/keyboard/_hex-bg.png" },
+            { "text": "4", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "white" }
+          ]
+        },
+        {
+          "id": "done",
+          "x": 396,
+          "y": 57,
+          "layers": [
+            { "text": "OK", "x": 25, "y": 15, "text_size": "medium", "text_color_palette": "blue_white" }
+          ],
+          "selected_layers": [
+            { "image_path": "assets/keyboard/_hex-bg.png" },
+            { "text": "OK", "x": 25, "y": 15, "text_size": "medium", "text_color_palette": "white" }
+          ]
+        }
+      ],
+      [
+        {
+          "id": "5",
+          "x": 11,
+          "y": 113,
+          "layers": [
+            { "text": "5", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "black" }
+          ],
+          "selected_layers": [
+            { "image_path": "assets/keyboard/_hex-bg.png" },
+            { "text": "5", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "white" }
+          ]
+        },
+        {
+          "id": "6",
+          "x": 88,
+          "y": 113,
+          "layers": [
+            { "text": "6", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "black" }
+          ],
+          "selected_layers": [
+            { "image_path": "assets/keyboard/_hex-bg.png" },
+            { "text": "6", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "white" }
+          ]
+        },
+        {
+          "id": "7",
+          "x": 165,
+          "y": 113,
+          "layers": [
+            { "text": "7", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "black" }
+          ],
+          "selected_layers": [
+            { "image_path": "assets/keyboard/_hex-bg.png" },
+            { "text": "7", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "white" }
+          ]
+        },
+        {
+          "id": "8",
+          "x": 242,
+          "y": 113,
+          "layers": [
+            { "text": "8", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "black" }
+          ],
+          "selected_layers": [
+            { "image_path": "assets/keyboard/_hex-bg.png" },
+            { "text": "8", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "white" }
+          ]
+        },
+        {
+          "id": "9",
+          "x": 319,
+          "y": 113,
+          "layers": [
+            { "text": "9", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "black" }
+          ],
+          "selected_layers": [
+            { "image_path": "assets/keyboard/_hex-bg.png" },
+            { "text": "9", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "white" }
+          ]
+        },
+        {
+          "id": "backspace",
+          "x": 396,
+          "y": 113,
+          "layers": [
+            { "text": "del", "x": 18, "y": 15, "text_size": "medium", "text_color_palette": "blue_white" }
+          ],
+          "selected_layers": [
+            { "image_path": "assets/keyboard/_hex-bg.png" },
+            { "text": "del", "x": 18, "y": 15, "text_size": "medium", "text_color_palette": "white" }
+          ]
+        }
+      ],
+      [
+        {
+          "id": "A",
+          "x": 11,
+          "y": 169,
+          "layers": [
+            { "text": "A", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "black" }
+          ],
+          "selected_layers": [
+            { "image_path": "assets/keyboard/_hex-bg.png" },
+            { "text": "A", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "white" }
+          ]
+        },
+        {
+          "id": "B",
+          "x": 88,
+          "y": 169,
+          "layers": [
+            { "text": "B", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "black" }
+          ],
+          "selected_layers": [
+            { "image_path": "assets/keyboard/_hex-bg.png" },
+            { "text": "B", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "white" }
+          ]
+        },
+        {
+          "id": "C",
+          "x": 165,
+          "y": 169,
+          "layers": [
+            { "text": "C", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "black" }
+          ],
+          "selected_layers": [
+            { "image_path": "assets/keyboard/_hex-bg.png" },
+            { "text": "C", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "white" }
+          ]
+        },
+        {
+          "id": "D",
+          "x": 242,
+          "y": 169,
+          "layers": [
+            { "text": "D", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "black" }
+          ],
+          "selected_layers": [
+            { "image_path": "assets/keyboard/_hex-bg.png" },
+            { "text": "D", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "white" }
+          ]
+        },
+        {
+          "id": "E",
+          "x": 319,
+          "y": 169,
+          "layers": [
+            { "text": "E", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "black" }
+          ],
+          "selected_layers": [
+            { "image_path": "assets/keyboard/_hex-bg.png" },
+            { "text": "E", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "white" }
+          ]
+        },
+        {
+          "id": "F",
+          "x": 396,
+          "y": 169,
+          "layers": [
+            { "text": "F", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "black" }
+          ],
+          "selected_layers": [
+            { "image_path": "assets/keyboard/_hex-bg.png" },
+            { "text": "F", "x": 31, "y": 15, "text_size": "medium", "text_color_palette": "white" }
+          ]
+        }
+      ]
+    ]
+  }
+}
