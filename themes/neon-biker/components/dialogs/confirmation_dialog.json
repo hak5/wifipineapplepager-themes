@@ -35,7 +35,7 @@
           ],
           "selected_layers": [
             { "image_path":  "assets/confirmation_dialog/generic_confirmation_button_selected.png", "x": 252, "y": 157 },
-            { "image_path":  "assets/optiondialog/check.png", "x": 299, "y": 168, "recolor_palette": "green" }
+            { "image_path":  "assets/optiondialog/check.png", "x": 299, "y": 168, "recolor_palette": "disabled_light_gray" }
           ],
           "target": "confirm"
         }

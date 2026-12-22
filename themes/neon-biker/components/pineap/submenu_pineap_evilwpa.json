@@ -13,13 +13,13 @@
   },
   "background": {
     "layers": [
-      { "image_path": "assets/pineap_bg.png", "x": 0, "y": 0 },
+      { "image_path": "assets/screen_bg.png", "x": 0, "y": 0 },
       { "image_path": "assets/divright.png", "x": 140, "y": 50 },
-      { "text": "PineAP",    "x": 10, "y": 50,  "text_color_palette": "gray" },
-      { "text": "Open AP",   "x": 10, "y": 85,  "text_color_palette": "gray" },
+      { "text": "PineAP",    "x": 10, "y": 50,  "text_color_palette": "soft_white" },
+      { "text": "Open AP",   "x": 10, "y": 85,  "text_color_palette": "soft_white" },
       { "text": "Evil WPA",  "x": 10, "y": 120, "text_color_palette": "yellow" },
-      { "text": "SSID Pool", "x": 10, "y": 155, "text_color_palette": "gray" },
-      { "text": "Filters",   "x": 10, "y": 190, "text_color_palette": "gray" }
+      { "text": "SSID Pool", "x": 10, "y": 155, "text_color_palette": "soft_white" },
+      { "text": "Filters",   "x": 10, "y": 190, "text_color_palette": "soft_white" }
     ]
   },
   "pages": [

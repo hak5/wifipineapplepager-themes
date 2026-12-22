@@ -13,13 +13,13 @@
   },
   "background": {
     "layers": [
-      { "image_path": "assets/settings_bg.png", "x": 0, "y": 0 },
+      { "image_path": "assets/screen_bg.png", "x": 0, "y": 0 },
       { "image_path": "assets/divright.png", "x": 140, "y": 50 },
-      { "text": "Clock", "x": 10, "y": 50,  "text_color_palette": "gray" },
+      { "text": "Clock", "x": 10, "y": 50,  "text_color_palette": "soft_white" },
       { "text": "GPS",       "x": 10, "y": 85,  "text_color_palette": "yellow" },
-      { "text": "Updates",   "x": 10, "y": 120, "text_color_palette": "gray" },
-      { "text": "Help",      "x": 10, "y": 155, "text_color_palette": "gray" },
-      { "text": "About",     "x": 10, "y": 190, "text_color_palette": "gray" }
+      { "text": "Updates",   "x": 10, "y": 120, "text_color_palette": "soft_white" },
+      { "text": "Help",      "x": 10, "y": 155, "text_color_palette": "soft_white" },
+      { "text": "About",     "x": 10, "y": 190, "text_color_palette": "soft_white" }
     ]
   },
   "pages": [
@@ -33,9 +33,9 @@
           "unselectable": true,
           "layers": [
             { "x":0, "text": "Lat:", "text_size": "medium", "text_color": "medium_gray"},
-            { "variable_name": "$_GPS_LAT", "x": 60, "string_template": {"text_size": "medium", "text_color_palette": "gray" } },
+            { "variable_name": "$_GPS_LAT", "x": 60, "string_template": {"text_size": "medium", "text_color_palette": "soft_white" } },
             { "x":160, "text": "Lon:", "text_size": "medium", "text_color": "medium_gray"},
-            { "variable_name": "$_GPS_LON", "x": 220, "string_template": {"text_size": "medium", "text_color_palette": "gray" }}
+            { "variable_name": "$_GPS_LON", "x": 220, "string_template": {"text_size": "medium", "text_color_palette": "soft_white" }}
           ]
         },
         {
