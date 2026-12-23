@@ -1,0 +1,271 @@
+{
+  "screen_name": "main_dashboard",
+  "status_bar": "default",
+  "windowed_canvas": false,
+  "cache_canvases": true,
+  "button_map": {
+    "a": "select",
+    "b": "noop",
+    "up": "previous",
+    "down": "next",
+    "left": "previous",
+    "right": "next"
+  },
+  "background": {
+    "layers": [
+      {
+        "image_path": "assets/dashboard/dracula-seuss.png",
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "background_color": {
+      "r": 27,
+      "g": 29,
+      "b": 40
+    }
+  },
+  "menu_items": [
+    {
+      "id": "pagerportal",
+      "layers": [
+        {
+          "image_path": "assets/dashboard/item_bg.png",
+          "x": 4,
+          "y": 5
+        },
+        {
+          "image_path": "assets/dashboard/icon-portal-door.png",
+          "x": 14,
+          "y": 15
+        }
+      ],
+      "selected_layers": [
+        {
+          "image_path": "assets/dashboard/highlight.png",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "image_path": "assets/dashboard/item_bg.png",
+          "x": 4,
+          "y": 5
+        },
+        {
+          "image_path": "assets/dashboard/icon-portal-door.png",
+          "x": 14,
+          "y": 15
+        },
+        {
+          "image_path": "assets/dashboard/label-pager-portal.png",
+          "x": -220,
+          "y": 37
+        }
+      ],
+      "x": 227,
+      "y": 127,
+      "target": "pager_portal_dashboard"
+    },
+    {
+      "id": "ALERTS",
+      "layers": [
+        {
+          "image_path": "assets/dashboard/item_bg.png",
+          "x": 4,
+          "y": 5
+        },
+        {
+          "image_path": "assets/dashboard/icon-alarm-bell.png",
+          "x": 14,
+          "y": 15
+        }
+      ],
+      "selected_layers": [
+        {
+          "image_path": "assets/dashboard/highlight.png",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "image_path": "assets/dashboard/item_bg.png",
+          "x": 4,
+          "y": 5
+        },
+        {
+          "image_path": "assets/dashboard/icon-alarm-bell.png",
+          "x": 14,
+          "y": 15
+        },
+        {
+          "image_path": "assets/dashboard/label-alerts.png",
+          "x": -256,
+          "y": 74
+        }
+      ],
+      "x": 263,
+      "y": 90,
+      "target": "alerts_dashboard"
+    },
+    {
+      "id": "PAYLOADS",
+      "layers": [
+        {
+          "image_path": "assets/dashboard/item_bg.png",
+          "x": 4,
+          "y": 5
+        },
+        {
+          "image_path": "assets/dashboard/icon-script-scroll.png",
+          "x": 14,
+          "y": 15
+        }
+      ],
+      "selected_layers": [
+        {
+          "image_path": "assets/dashboard/highlight.png",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "image_path": "assets/dashboard/item_bg.png",
+          "x": 4,
+          "y": 5
+        },
+        {
+          "image_path": "assets/dashboard/icon-script-scroll.png",
+          "x": 14,
+          "y": 15
+        },
+        {
+          "image_path": "assets/dashboard/label-payloads.png",
+          "x": -292,
+          "y": 37
+        }
+      ],
+      "x": 299,
+      "y": 127,
+      "target": "payloads_dashboard",
+      "variable": "$_PAYLOAD_CATEGORIES"
+    },
+    {
+      "id": "RECON",
+      "layers": [
+        {
+          "image_path": "assets/dashboard/item_bg.png",
+          "x": 4,
+          "y": 5
+        },
+        {
+          "image_path": "assets/dashboard/icon-hilltop-telescope.png",
+          "x": 14,
+          "y": 15
+        }
+      ],
+      "selected_layers": [
+        {
+          "image_path": "assets/dashboard/highlight.png",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "image_path": "assets/dashboard/item_bg.png",
+          "x": 4,
+          "y": 5
+        },
+        {
+          "image_path": "assets/dashboard/icon-hilltop-telescope.png",
+          "x": 14,
+          "y": 15
+        },
+        {
+          "image_path": "assets/dashboard/label-recon.png",
+          "x": -328,
+          "y": 73
+        }
+      ],
+      "x": 335,
+      "y": 91,
+      "target": "recon_dashboard"
+    },
+    {
+      "id": "PINEAP",
+      "layers": [
+        {
+          "image_path": "assets/dashboard/item_bg.png",
+          "x": 4,
+          "y": 5
+        },
+        {
+          "image_path": "assets/dashboard/icon-striped-pineapple.png",
+          "x": 14,
+          "y": 15
+        }
+      ],
+      "selected_layers": [
+        {
+          "image_path": "assets/dashboard/highlight.png",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "image_path": "assets/dashboard/item_bg.png",
+          "x": 4,
+          "y": 5
+        },
+        {
+          "image_path": "assets/dashboard/icon-striped-pineapple.png",
+          "x": 14,
+          "y": 15
+        },
+        {
+          "image_path": "assets/dashboard/label-pineap.png",
+          "x": -366,
+          "y": 38
+        }
+      ],
+      "x": 373,
+      "y": 126,
+      "target": "pineap_menu"
+    },
+    {
+      "id": "SETTINGS",
+      "layers": [
+        {
+          "image_path": "assets/dashboard/item_bg.png",
+          "x": 4,
+          "y": 5
+        },
+        {
+          "image_path": "assets/dashboard/icon-wonky-sliders.png",
+          "x": 14,
+          "y": 15
+        }
+      ],
+      "selected_layers": [
+        {
+          "image_path": "assets/dashboard/highlight.png",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "image_path": "assets/dashboard/item_bg.png",
+          "x": 4,
+          "y": 5
+        },
+        {
+          "image_path": "assets/dashboard/icon-wonky-sliders.png",
+          "x": 14,
+          "y": 15
+        },
+        {
+          "image_path": "assets/dashboard/label-settings.png",
+          "x": -403,
+          "y": 73
+        }
+      ],
+      "x": 410,
+      "y": 91,
+      "target": "settings_menu"
+    }
+  ]
+}

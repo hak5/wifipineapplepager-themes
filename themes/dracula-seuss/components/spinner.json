@@ -1,0 +1,63 @@
+{
+  "screen_name": "spinner",
+  "windowed_canvas": true,
+  "cache_canvases": true,
+  "menu_items": [
+    {
+      "id": "spinner",
+      "animation_interval": 0.16,
+      "animation": [
+        {
+          "image_path": "assets/spinner/spinner1.png",
+          "x": 92,
+          "y": 44
+        },
+        {
+          "image_path": "assets/spinner/spinner2.png",
+          "x": 92,
+          "y": 44
+        },
+        {
+          "image_path": "assets/spinner/spinner3.png",
+          "x": 92,
+          "y": 44
+        },
+        {
+          "image_path": "assets/spinner/spinner4.png",
+          "x": 92,
+          "y": 44
+        },
+        {
+          "image_path": "assets/spinner/spinner5.png",
+          "x": 92,
+          "y": 44
+        },
+        {
+          "image_path": "assets/spinner/spinner6.png",
+          "x": 92,
+          "y": 44
+        },
+        {
+          "image_path": "assets/spinner/spinner7.png",
+          "x": 92,
+          "y": 44
+        },
+        {
+          "image_path": "assets/spinner/spinner8.png",
+          "x": 92,
+          "y": 44
+        }
+      ]
+    },
+    {
+      "id": "spinner_text",
+      "unselectable": true,
+      "layers": [
+        {
+          "variable_name": "$_INPUT",
+          "use_template": "spinner_text"
+        }
+      ]
+    }
+  ]
+}
